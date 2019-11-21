@@ -6,10 +6,7 @@
 [IoT Principles](https://github.com/sedioben/IoTproject/wiki/Design-and-IoT-Principles)<br>
 ***
 
-
-## **Iteration 1**
-
-[[1] Co Creation](https://github.com/sedioben/IoTproject/wiki/%5B1%5D-Co-Creation)<br>
+## **[Co Creation](https://github.com/sedioben/IoTproject/wiki/%5B1%5D-Co-Creation)**
 * [Persona](https://github.com/sedioben/IoTproject/wiki/Personas)
 * [Value Proposition Canvas](https://github.com/sedioben/IoTproject/wiki/Value-Proposition-Canvas)
 * [Value Driver](https://github.com/sedioben/IoTproject/wiki/Value-Driver)
@@ -17,7 +14,7 @@
 * [Lean Canvas](https://github.com/sedioben/IoTproject/wiki/Lean-Canvas-%E2%80%90-Iteration-1)
 * [Elevator Pitch](https://github.com/sedioben/IoTproject/wiki/Elevator-Pitch)<br>
 
-[[1] Exploration](https://github.com/sedioben/IoTproject/wiki/%5B1%5D-Exploration)<br>
+## **[Exploration](https://github.com/sedioben/IoTproject/wiki/%5B1%5D-Exploration)**
 * [User Story Mapping MVP 1](https://github.com/sedioben/IoTproject/wiki/User-Story-Mapping-%E2%80%90-Iteration-1)
 * [Architecture](https://github.com/sedioben/IoTproject/wiki/Architecture-%E2%80%90-Iteration-1)
 * [Communication Behavior](https://github.com/sedioben/IoTproject/wiki/Communication-Behavior-%E2%80%90-Iteration-1)
@@ -25,26 +22,8 @@
 * [Mock Ups Rubi](https://github.com/sedioben/IoTproject/wiki/Mock-Ups-Rubi-%E2%80%90-Iteration-1)
 * [Mock Ups Brewbot Platform](https://github.com/sedioben/IoTproject/wiki/Mock-Up-Brewbot-Platform-%E2%80%90-Iteration-1)<br>
 
-[[1] Experimentation](https://github.com/sedioben/IoTproject/wiki/%5B1%5D-Experimentation)<br>
-[[1] Evaluation](https://github.com/sedioben/IoTproject/wiki/%5B1%5D-Evaluation)<br>
-
-***
-
-## **Iteration 2**
-
-[[2] Co-Creation](https://github.com/sedioben/IoTproject/wiki/%5B2%5D-Co-Creation)<br>
-* [Lean Canvas](https://github.com/sedioben/IoTproject/wiki/Lean-Canvas-%E2%80%90-Iteration-2)<br>
-
-[[2] Exploration](https://github.com/sedioben/IoTproject/wiki/%5B2%5D-Exploration)<br>
-* [User Story Mapping MVP 2](https://github.com/sedioben/IoTproject/wiki/User-Story-Mapping-%E2%80%90-Iteration-2)
-* [Architecture](https://github.com/sedioben/IoTproject/wiki/Architecture-%E2%80%90-Iteration-2)
-* [Communication Behavior](https://github.com/sedioben/IoTproject/wiki/Communication-Behavior-%E2%80%90-Iteration-2)<br>
-* [Exploration Test Set Up](https://github.com/sedioben/IoTproject/wiki/Exploration-Test-Set-Up-%E2%80%90-Iteration-2)<br>
-* [Mock Ups Rubi](https://github.com/sedioben/IoTproject/wiki/Mock-Ups-Rubi-%E2%80%90-Iteration-2)
-* [Mock Ups Brewbot Platform](https://github.com/sedioben/IoTproject/wiki/Mock-Up-Brewbot-Platform-%E2%80%90-Iteration-2)<br>
-
-[[2] Experimentation](https://github.com/sedioben/IoTproject/wiki/%5B2%5D-Experimentation)<br>
-[[2] Evaluation](https://github.com/sedioben/IoTproject/wiki/%5B2%5D-Evaluation)<br>
+## **[Experimentation](https://github.com/sedioben/IoTproject/wiki/%5B1%5D-Experimentation)**
+## **[Evaluation](https://github.com/sedioben/IoTproject/wiki/%5B1%5D-Evaluation)**
 
 ***
 ### **Video**
