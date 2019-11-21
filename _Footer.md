@@ -1,1 +1,1 @@
-Documentation by _Neslihan Özal, Sarah Heider, Verena Zielonka, Irina Ronner, Erwin Adschalow, Brian Eiband, Mehid Smaijil_
+Documentation by Sedi Oben-Torks, Frederik Prigge, Marc-Philipp Reinbold, Lukas Rössler

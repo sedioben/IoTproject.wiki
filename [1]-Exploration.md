@@ -22,11 +22,11 @@ In this step, our Mission is to find out whether this approach solves the proble
 
 These are our first drafts:
 
-[Click here to go to: Test Set Up](https://github.com/NeslihanO/IoT-project/wiki/Exploration-Test-Set-Up-%E2%80%90-Iteration-1)
+[Click here to go to: Test Set Up](https://github.com/sedioben/IoT-project/wiki/Exploration-Test-Set-Up-%E2%80%90-Iteration-1)
 
-[Click here to go to: Mock Up of Brewbot Portal](https://github.com/NeslihanO/IoT-project/wiki/Mock-Up-Brewbot-Platform-%E2%80%90-Iteration-1)
+[Click here to go to: Mock Up of Brewbot Portal](https://github.com/sedioben/IoT-project/wiki/Mock-Up-Brewbot-Platform-%E2%80%90-Iteration-1)
 
-[Click here to go to: Mock Up of Rubi](https://github.com/NeslihanO/IoT-project/wiki/Mock-Ups-Rubi-%E2%80%90-Iteration-1)
+[Click here to go to: Mock Up of Rubi](https://github.com/sedioben/IoT-project/wiki/Mock-Ups-Rubi-%E2%80%90-Iteration-1)
 
 
 After we built the mock up we demonstrated the mock up to different test users and let them try. We noted their feedback and modified the mock up. The modification included no additional feature, but little changes like where to locate the camera.
