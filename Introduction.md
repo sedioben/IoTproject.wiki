@@ -1,5 +1,5 @@
 # Welcome to our IoTproject!
-## "A coffee maker that remembers you"
+## "The restaurant at home"
 
 **Introduction**
 
