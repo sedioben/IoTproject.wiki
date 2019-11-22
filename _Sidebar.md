@@ -26,10 +26,9 @@
 ## **[Evaluation](https://github.com/sedioben/IoTproject/wiki/Evaluation)**
 
 ***
-### **Video**
-[Video](https://github.com/sedioben/IoTproject/blob/master/Iot_Iteration_1.mp4)<br>
+### **[Video](https://github.com/sedioben/IoTproject/blob/master/Iot_Iteration_1.mp4)**
+
 
 ***
 
-### **Presentation**
-[Presentation](https://github.com/sedioben/IoTproject/blob/master/IoT_Pr%C3%A4sentation_Brewbot_29062018.pdf)<br>
+### **[Presentation](https://github.com/sedioben/IoTproject/blob/master/IoT_Pr%C3%A4sentation_Brewbot_29062018.pdf)**
