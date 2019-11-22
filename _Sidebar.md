@@ -4,23 +4,23 @@
 [Organization](https://github.com/sedioben/IoTproject/wiki/Organization)<br>
 [Living Lab Method](https://github.com/sedioben/IoTproject/wiki/Living-Lab-Method)<br>
 [IoT Principles](https://github.com/sedioben/IoTproject/wiki/Design-and-IoT-Principles)<br>
-***
+***#
 
 ## **[Co Creation](https://github.com/sedioben/IoTproject/wiki/Co-Creation)**
 * [Persona](https://github.com/sedioben/IoTproject/wiki/Personas)
 * [Value Proposition Canvas](https://github.com/sedioben/IoTproject/wiki/Value-Proposition-Canvas)
 * [Value Driver](https://github.com/sedioben/IoTproject/wiki/Value-Driver)
 * [Product Vision Board](https://github.com/sedioben/IoTproject/wiki/Product-Vision-Board)
-* [Lean Canvas](https://github.com/sedioben/IoTproject/wiki/Lean-Canvas-%E2%80%90-Iteration-1)
+* [Lean Canvas](https://github.com/sedioben/IoTproject/wiki/Lean-Canvas)
 * [Elevator Pitch](https://github.com/sedioben/IoTproject/wiki/Elevator-Pitch)<br>
 
 ## **[Exploration](https://github.com/sedioben/IoTproject/wiki/Exploration)**
-* [User Story Mapping MVP 1](https://github.com/sedioben/IoTproject/wiki/User-Story-Mapping-%E2%80%90-Iteration-1)
-* [Architecture](https://github.com/sedioben/IoTproject/wiki/Architecture-%E2%80%90-Iteration-1)
-* [Communication Behavior](https://github.com/sedioben/IoTproject/wiki/Communication-Behavior-%E2%80%90-Iteration-1)
-* [Exploration Test Set Up](https://github.com/sedioben/IoTproject/wiki/Exploration-Test-Set-Up-%E2%80%90-Iteration-1)
-* [Mock Ups Rubi](https://github.com/sedioben/IoTproject/wiki/Mock-Ups-Rubi-%E2%80%90-Iteration-1)
-* [Mock Ups Brewbot Platform](https://github.com/sedioben/IoTproject/wiki/Mock-Up-Brewbot-Platform-%E2%80%90-Iteration-1)<br>
+* [User Story Mapping MVP 1](https://github.com/sedioben/IoTproject/wiki/User-Story-Mapping)
+* [Architecture](https://github.com/sedioben/IoTproject/wiki/Architecture)
+* [Communication Behavior](https://github.com/sedioben/IoTproject/wiki/Communication-Behavior)
+* [Exploration Test Set Up](https://github.com/sedioben/IoTproject/wiki/Exploration-Test-Set-Up)
+* [Mock Ups Rubi](https://github.com/sedioben/IoTproject/wiki/Mock-Ups-Device)
+* [Mock Ups Brewbot Platform](https://github.com/sedioben/IoTproject/wiki/Mock-Up-Platform)<br>
 
 ## **[Experimentation](https://github.com/sedioben/IoTproject/wiki/Experimentation)**
 ## **[Evaluation](https://github.com/sedioben/IoTproject/wiki/Evaluation)**
