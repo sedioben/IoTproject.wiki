@@ -19,8 +19,8 @@
 * [Architecture](https://github.com/sedioben/IoTproject/wiki/Architecture)
 * [Communication Behavior](https://github.com/sedioben/IoTproject/wiki/Communication-Behavior)
 * [Exploration Test Set Up](https://github.com/sedioben/IoTproject/wiki/Exploration-Test-Set-Up)
-* [Mock Ups Rubi](https://github.com/sedioben/IoTproject/wiki/Mock-Ups-Device)
-* [Mock Ups Brewbot Platform](https://github.com/sedioben/IoTproject/wiki/Mock-Up-Platform)<br>
+* [Mock Ups Device](https://github.com/sedioben/IoTproject/wiki/Mock-Ups-Device)
+* [Mock Ups  Platform](https://github.com/sedioben/IoTproject/wiki/Mock-Up-Platform)<br>
 
 ## **[Experimentation](https://github.com/sedioben/IoTproject/wiki/Experimentation)**
 ## **[Evaluation](https://github.com/sedioben/IoTproject/wiki/Evaluation)**
