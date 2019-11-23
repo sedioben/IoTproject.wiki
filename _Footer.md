@@ -1,1 +1,1 @@
-Documentation by Sedi Oben-Torks, Frederik Prigge, Marc-Philipp Reinbold, Lukas Rössler
+Documentation by Sedi Oben-Torks, Frederik Prigge, Marc-Phillip Reinbold, Lukas Rössler
