@@ -4,7 +4,7 @@
 [Organization](https://github.com/sedioben/IoTproject/wiki/Organization)<br>
 [Living Lab Method](https://github.com/sedioben/IoTproject/wiki/Living-Lab-Method)<br>
 [IoT Principles](https://github.com/sedioben/IoTproject/wiki/Design-and-IoT-Principles)<br>
-
+[IoT Architecture](https://github.com/sedioben/IoTproject/wiki/IoT-Architecture)<br>
 
 ## **[Co Creation](https://github.com/sedioben/IoTproject/wiki/Co-Creation)**
 * [Persona](https://github.com/sedioben/IoTproject/wiki/Personas)
