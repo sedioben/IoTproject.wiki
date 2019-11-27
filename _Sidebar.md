@@ -24,7 +24,7 @@
 * [Mock Up](https://github.com/sedioben/IoTproject/wiki/Mock-Up)
 
 ## **[Experimentation](https://github.com/sedioben/IoTproject/wiki/Experimentation)**
-* [Living Lab Set-up(https://github.com/sedioben/IoTproject/wiki/living-lab)
+* [Living Lab Set-](https://github.com/sedioben/IoTproject/wiki/living-lab)
 * [Data Collection](https://github.com/sedioben/IoTproject/wiki/data-collection)
 
 ## **[Evaluation](https://github.com/sedioben/IoTproject/wiki/Evaluation)**
