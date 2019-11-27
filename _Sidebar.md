@@ -7,23 +7,30 @@
 [IoT Architecture](https://github.com/sedioben/IoTproject/wiki/IoT-Architecture)<br>
 
 ## **[Co Creation](https://github.com/sedioben/IoTproject/wiki/Co-Creation)**
+* [Product Vision Board](https://github.com/sedioben/IoTproject/wiki/Product-Vision-Board)
 * [Persona](https://github.com/sedioben/IoTproject/wiki/Personas)
 * [Value Proposition Canvas](https://github.com/sedioben/IoTproject/wiki/Value-Proposition-Canvas)
-* [Value Driver](https://github.com/sedioben/IoTproject/wiki/Value-Driver)
-* [Product Vision Board](https://github.com/sedioben/IoTproject/wiki/Product-Vision-Board)
 * [Lean Canvas](https://github.com/sedioben/IoTproject/wiki/Lean-Canvas)
+* [IoT Business Model Logic](https://github.com/sedioben/IoTproject/wiki/IoT-bml)
 * [Elevator Pitch](https://github.com/sedioben/IoTproject/wiki/Elevator-Pitch)<br>
 
+
 ## **[Exploration](https://github.com/sedioben/IoTproject/wiki/Exploration)**
-* [User Story Mapping MVP 1](https://github.com/sedioben/IoTproject/wiki/User-Story-Mapping)
+* [User Story Mapping](https://github.com/sedioben/IoTproject/wiki/User-Story-Mapping)
+* [MVP](https://github.com/sedioben/IoTproject/wiki/MVP)
 * [Architecture](https://github.com/sedioben/IoTproject/wiki/Architecture)
 * [Communication Behavior](https://github.com/sedioben/IoTproject/wiki/Communication-Behavior)
 * [Exploration Test Set Up](https://github.com/sedioben/IoTproject/wiki/Exploration-Test-Set-Up)
-* [Mock Ups Device](https://github.com/sedioben/IoTproject/wiki/Mock-Ups-Device)
-* [Mock Ups  Platform](https://github.com/sedioben/IoTproject/wiki/Mock-Up-Platform)<br>
+* [Mock Up](https://github.com/sedioben/IoTproject/wiki/Mock-Up)
 
 ## **[Experimentation](https://github.com/sedioben/IoTproject/wiki/Experimentation)**
+* [Living Lab Set-up(https://github.com/sedioben/IoTproject/wiki/living-lab)
+* [Data Collection](https://github.com/sedioben/IoTproject/wiki/data-collection)
+
 ## **[Evaluation](https://github.com/sedioben/IoTproject/wiki/Evaluation)**
+* [Validation](https://github.com/sedioben/IoTproject/wiki/validation)
+* [Expected Outcome](https://github.com/sedioben/IoTproject/wiki/outcome)
+* [Learnings](https://github.com/sedioben/IoTproject/wiki/learnings)
 
 ***
 ### **[Video](https://github.com/sedioben/IoTproject/blob/master/Iot_Iteration_1.mp4)**
