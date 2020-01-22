@@ -3,7 +3,7 @@
 
 The Living Lab is a systematic user-centered research method for developing and exploring new ideas. 
 Through the co-creation approach not only the innovation and research processes are combined but also that users and stakeholder e.g. partners and designers participate and work together in this phase. By doing this, the goal is to gain access to users' ideas, experiences and knowledge based on their daily needs and desires related to IoT applications, products and services.
-The users also participate by generating ideas, innovative concepts and the associated hardware or software.
+The users also participate by generating ideas, innovative concepts and bringing in the associated hardware or software.
 
 Living Labs enable research groups to improve and create value in products, services or IoT applications.
 
