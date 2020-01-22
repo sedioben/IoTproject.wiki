@@ -14,7 +14,8 @@ The Living Lab Method consists of the following phases:
 
 
 ## **Co-Creation**
-The first phase consists of three sub-phases of analysis (problems, needs and market analysis), ideation and co-design with users and other stakeholders. This can include tools like brainstorming sessions, focus groups or interviews and questionnaires. Further tools can be used to build a clear picture (Personas, Canvas Methods...). After ranking or filtering the ideas, a promising idea is chosen.
+
+The first phase consists of three sub-phases of analysis (problems, needs and market analysis), ideation and co-design with users and other stakeholders. Tools to be used in this stage are brainstorming sessions, focus groups or interviews and questionnaires. Other instruments can be used to get a more detailed view e.g. Personas, Canvas Methods, etc.). After filtering and ranking the ideas, a innovative and highly promising idea will be selected.
 
 
 ## **Exploration**
@@ -28,7 +29,9 @@ The prototypes can be used to simulate products and services of an idea in order
 
 ## **Experimentation**
 
-After validating, that the prototype works, the third step is to test the idea. For this, testbeds and trials or ethnographic methods are commonly used tools. The research team aims to understand the interaction and behavior towards products or services.  For the experimentation phase hypotheses can be formulated and data can be defined that should be collected to validate the hypotheses.
+After building the prototype, the experimentation phase puts it to extensive testing. The goal is to test the solution in situations which are as 'real life' as possible. The testing can be done over a short or long term with a few or a large amount of users. 
+At the end of this phase following decision has to be made: 
+Either heading back to the exploration stage and iterate the solution or is the solution ready to continue with the evaluation stage? 
 
 ## **Evaluation**
 
