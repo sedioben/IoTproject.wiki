@@ -41,5 +41,5 @@ All in all the conclusions made in this phase can help to uncover improvements a
 Source: 
 [ausmt](https://www.ausmt.org/index.php/AUSMT/article/view/134/117),
 [Wikipedia](https://en.wikipedia.org/wiki/Living_lab),
-[U4IoT] (https://u4iot.eu/pdf/U4IoT_LivingLabMethodology_Handbook.pdf),
+[U4IoT](https://u4iot.eu/pdf/U4IoT_LivingLabMethodology_Handbook.pdf),
 [Lecture Slides](https://kfrusrv2.reutlingen-university.de/moodle/login/index.php)
