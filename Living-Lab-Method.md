@@ -7,7 +7,8 @@ The users also participate by generating ideas, innovative concepts and the asso
 
 Living Labs enable research groups to improve and create value in products, services or IoT applications.
 
-The integration of users is an essential part of the Living Lab Method. This allows for the consideration of requirements directly in the process and avoids mistakes in development which can be very expensive. Therefore, it is possible to make a decision whether you continue your innovation idea or stop  it. Moreover, the early integration of users allows for testing the prototypes in real life use cases, making early changes and finally reducing uncertainty of new products or services. 
+Living Labs can be characterized in multiple ways and serve several purposes. 
+They are both practice-driven organisations that facilitate and foster open, collaborative innovation, as well as real-life environments or arenas, where both open innovation and user innovation processes can be studied and experimented with, and where new solutions are developed. 
 
 The Living Lab Method consists of the following phases:
 
@@ -18,23 +19,27 @@ The first phase consists of three sub-phases of analysis (problems, needs and ma
 
 ## **Exploration**
 
-In the second phase the task is to find out whether the idea can work. The main tool used is prototyping. With prototypes, products or services can be simulated and it is easier to explain these to the research team and other stakeholders. For this, rapid prototyping or fake mock-ups can be used.
+In the exploration phase the main goal is to get an overview of the current habits and practices of the target users. Then the mission is to move from idea towards concept or prototype of the solution. 
+After identifying the problem the solution will be fitted with the problem as good as possible. 
+In other words, this task would be labeled as the 'problem-solution fit'. 
+
+The main tool used in the exploration phase is prototyping. 
+The prototypes can be used to simulate products and services of an idea in order to better explain them to team members or stakeholders.
 
 ## **Experimentation**
 
-After the insight that the prototype can work, the third step is to test the idea. For this, testbeds and trials or ethnographic methods are commonly used tools. The research team aims to understand the interaction and behavior towards products or services.  For the experimentation phase hypotheses can be formulated and data can be defined that should be collected to validate the hypotheses.
+After validating, that the prototype works, the third step is to test the idea. For this, testbeds and trials or ethnographic methods are commonly used tools. The research team aims to understand the interaction and behavior towards products or services.  For the experimentation phase hypotheses can be formulated and data can be defined that should be collected to validate the hypotheses.
 
 ## **Evaluation**
 
-The feedback of the experimenation phase is the base for the evaluation phase that allows for improvements in product, service or environment. In the evaluation phase data can be analyzed, hypotheses can be validated and conclusions can be made. For this, professional and expert evaluations or focus groups can be used. Identified issues go to the next iteration. 
-
-
+The evaluation phase is the most critical step in the whole living lab process because it has to identify the solutions' ability to permeate across users and their environments. 
+The evaluation of a process can be considered from different viewpoints. For example one of those viewpoint is on understanding the potential market for this solution and whether it has the capacity of generating revenue.
+All in all the conclusions made in this phase can help to uncover improvements and opportunities in order to optimize to the solution.
 
 ***
 
 Source: 
 [ausmt](https://www.ausmt.org/index.php/AUSMT/article/view/134/117),
 [Wikipedia](https://en.wikipedia.org/wiki/Living_lab),
-[Alcotra](http://www.alcotra-innovation.eu/progetto/doc/Short_guide_on_Living_Labs_and_some_good_practices.pdf),
-[Resources](https://epub.wupperinst.org/frontdoor/deliver/index/docId/5610/file/5610_VonGeibler.pdf),
+[U4IoT] (https://u4iot.eu/pdf/U4IoT_LivingLabMethodology_Handbook.pdf),
 [Lecture Slides](https://kfrusrv2.reutlingen-university.de/moodle/login/index.php)
