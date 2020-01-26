@@ -9,7 +9,7 @@ More specifically, the project involves the demonstration of the **"Replicator" 
 
 ![](https://s.yimg.com/uu/api/res/1.2/PSO1.6auboQ4i8H16n2l0w--~B/aD03MjE7dz0xMjc3O3NtPTE7YXBwaWQ9eXRhY2h5b24-/http://media.zenfs.com/en_US/News/SPACE.com/NASAs_Star_Trek_Replicator_Challenge-b2057dc872447ab98a71b779b9b9a9ec)
 
-We welcome you to our Smart Living Lab Project, identifying the possibilities of providing meals and dishes, where preparation of it is not perceived in a home environment.
+We welcome you to our Smart Living Lab Project, in which we try to bring the restaurant to the customer´s home.
 
 **Come'N'Eat**
 
