@@ -1,5 +1,5 @@
 # Welcome to our IoT project @ HHZ 
-## Come'N'Eat - Slogan
+## Slogan
 
 **Introduction**
 
@@ -8,6 +8,10 @@ We welcome you to our Smart Living Lab Project, identifying the possibilities of
 **Task**
 
 The task of the project is the experimental research of new IoT living environments and the application of IoT development methods with a special emphasis on the Living Lab Process. Specifically, the project involves the demonstration of the "Replicator" as an IoT application ("The Restaurant at Home"), in which the daily routine is massively supported by the embedding of Smart Object Computers. 
+
+**Come'N'Eat**
+
+Vorstellung der Idee
 
 **Procedure**
 
