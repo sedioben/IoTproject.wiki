@@ -6,3 +6,7 @@ On the right side, the Value Proposition Canvas describes a specific customer se
 
 
 ![](http://www2.hec.unil.ch/wpmu/ypigneur/wp-content/uploads/sites/15/2012/12/8261213902_ab9505e7f8_z.jpg)
+
+With the input of our Product Vision Board including our vision, target groups, needs, product and value and the definition of our two personas “Marco” and “Lena”, we tried to get a deeper understanding of the customer groups by using the Value Proposition Canvas.
+
+One the one hand it helped us to identify the customer tasks, that they try to solve for our scenario, the problems that they have to overcome to complete the tasks and the benefits that are demanded and desired by our customers. On the other hand we got a closer look at the services that are relevant for our customer group, the offerings we can give them to solve their problems and describe how this offers provide benefit to them:
