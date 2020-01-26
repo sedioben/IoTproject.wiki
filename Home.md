@@ -3,6 +3,8 @@
 
 **Introduction**
 
+Hier müssen paar allgemeine Informationen hin
+
 We welcome you to our Smart Living Lab Project, identifying the possibilities of providing meals and dishes, where preparation of it is not perceived in a home environment
 
 **Task**
