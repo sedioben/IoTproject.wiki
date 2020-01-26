@@ -4,4 +4,5 @@ The Value Proposition Canvas is a **supplement** to the **Business Model Canvas*
 
 On the right side, the Value Proposition Canvas describes a specific customer segment in terms of **tasks, problems ("Pains) and benefits ("Gains")**. The left side, on the other hand, takes the view of the supplier. It lists **products and services** that are relevant to the respective customer segment, describes **problem solvers ("Pain Relivers")** and **benefit providers ("Gain Creators")**:
 
-![](https://www.startplatz.de/wp-content/uploads/2016/01/Value-Proposition-Canvas-e1488875877719-1024x488.jpg)
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1ZaLpt185tpgF3NWYMqVsHs9frnsK9tx4Qby4IETtZCXO6Nh-5w&s)
