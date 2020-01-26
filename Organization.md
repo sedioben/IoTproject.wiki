@@ -1,4 +1,6 @@
-The team consists of the following 4 team members:
+The team consists of the following four members:
+
+
 
 * Sedi Oben-Torks
 * Frederik Prigge
