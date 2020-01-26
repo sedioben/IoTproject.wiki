@@ -1,5 +1,5 @@
 # Welcome to our IoTproject!
-## "The restaurant at home"
+Your Fitness Food adapted to your lifestyle. Imagine a service, that serves you food based on analysing your behavior a the right time suited to your lifestyle at the right spot. Josh is your assistant, that accompanies you throughout your day. It analyses your sleeping behavior, your calendar and your fitness activities as well as recommends you goals to be a healthy and long living person. You wake up in the morning for work, follow your morning routine and after a shower, you await your healthy breakfast menu with porridge and power food just at the time where you step out of the bathroom. How this is possible, will be explained in our repository.
 
 **Introduction**
 
