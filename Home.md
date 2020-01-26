@@ -1,5 +1,5 @@
 # Welcome to our IoT project @ HHZ 
-## Slogan
+## Disrupting the existing food delivery experience by bringing the restaurant to the customer´s home
 
 **Introduction**
 
