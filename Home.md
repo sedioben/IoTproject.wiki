@@ -3,13 +3,9 @@
 
 **Introduction**
 
-Hier müssen paar allgemeine Informationen hin
+We are four students at the "Herman Hollerith Zentrum" (HHZ) in Böblingen and will be graduating with a master’s degree in Digital Business Management in 2020. As part of the course “Internet of Things” we got the task for an experimental research of new IoT living environments and the application of IoT development methods with a special emphasis on the Living Lab Process. More specifically, the project involves the demonstration of the "Replicator" as an IoT application ("The Restaurant at Home"), in which the daily routine is massively supported by the embedding of Smart Object Computers.
 
 We welcome you to our Smart Living Lab Project, identifying the possibilities of providing meals and dishes, where preparation of it is not perceived in a home environment
-
-**Task**
-
-The task of the project is the experimental research of new IoT living environments and the application of IoT development methods with a special emphasis on the Living Lab Process. Specifically, the project involves the demonstration of the "Replicator" as an IoT application ("The Restaurant at Home"), in which the daily routine is massively supported by the embedding of Smart Object Computers. 
 
 **Come'N'Eat**
 
