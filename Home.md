@@ -2,13 +2,10 @@
 
 **Introduction**
 
-Goal of the project is to apply IoT Development Methods with a special focus on the Living Lab Process. With the utopian idea of Food Cards and Food Synthesizers in Star Trek a dispenser can be realized through IoT. 
-
 We welcome you to our Smart Living Lab Project, identifying the possibilities of providing meals and dishes, where preparation of it is not perceived in a home environment
 
-**Our Product Name**
-
-
+**Task**
+The task of the project is the experimental research of new IoT living environments and the application of IoT development methods with a special emphasis on the Living Lab Process. Specifically, the project involves the demonstration of the "Replicator" as an IoT application ("The Restaurant at Home"), in which the daily routine is massively supported by the embedding of Smart Object Computers. 
 
 **Procedure**
 
