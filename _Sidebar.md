@@ -11,7 +11,7 @@
 * [Persona](https://github.com/sedioben/IoTproject/wiki/Personas)
 * [Value Proposition Canvas](https://github.com/sedioben/IoTproject/wiki/Value-Proposition-Canvas)
 * [Lean Canvas](https://github.com/sedioben/IoTproject/wiki/Lean-Canvas)
-* [IoT Business Model Logic](https://github.com/sedioben/IoTproject/wiki/IoT-bml)
+* [IoT Business Model Logic](https://github.com/sedioben/IoTproject/wiki/IoT-Business-Model-Logic)
 * [Elevator Pitch](https://github.com/sedioben/IoTproject/wiki/Elevator-Pitch)<br>
 
 
