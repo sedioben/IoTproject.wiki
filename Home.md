@@ -1,5 +1,4 @@
-# Welcome to our IoT project 
-@ Hermann Hollerith Zentrum 
+# Welcome to our IoT project @ HHZ 
 
 **Introduction**
 
