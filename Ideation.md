@@ -1,7 +1,7 @@
-# Context Analysis
+## Context Analysis
 It's 2020 and the IoT Hackathon at the Hermann Hollerith Zentrum is looking into an utopian future that provides the chance of eliminating media breaks in the era of Internet of Things. In a world of food delivery services growing in the market, still there are many manual steps required to eat for food on your sofa. 
 
-## As-Is Analysis 
+### As-Is Analysis 
 
 1) You are sitting in the office and would like to eat healthy food, but you don't have any clue
 2) You search through food delivery services, looking at different restaurants and food they offer in their menu
@@ -9,11 +9,10 @@ It's 2020 and the IoT Hackathon at the Hermann Hollerith Zentrum is looking into
 4) The food delivery service comes to your home, you need to be available.
 5) You need to process by unpacking your food at home 
 
-# Idea Generation 
+## Idea Generation 
 In the following, our Living Lab Process, we assessed the current situation and went into brainstorming of how IoT can solve our media breaks, that we are surrounded with. 
 
 **Idea 1**
-
 Delivery Everywhere suited to your diet. Your food will be delivered to you by us as your supplier, wherever you are. We make sure that you stick to your diet and that you get food at the optimal time and without extra effort. Depending on the progress of your diet and activities, your meal plan will be adjusted.
 
 **Idea 2**
@@ -31,7 +30,7 @@ Breakfast scenario: Preparing breakfast always takes a long time. Especially in 
 **Idea 6**
 A supermarket automatically fills up your fridge with food. On the basis of your calendar and your normal consumption, a forecast is made of how much you will need in the coming weeks and it is delivered to your fridge.
 
-# Idea Ranking 
+## Idea Ranking 
 In the following, we wanted do have a brief feedback, what idea is most feasible to consumers. Therefore, we started a ranking on sli.do, which ideas are most relevant to consumers.
 Bild
 
@@ -39,5 +38,5 @@ Bild
 
 **As an outcome, the idea 2 has been ranked as most relevant to our customers.**
 
-# Idea for Living Lab 
+## Idea for Living Lab 
 
