@@ -1,13 +1,12 @@
-# Welcome to our IoTproject!
-Your Fitness Food adapted to your lifestyle. Imagine a service, that serves you food based on analysing your behavior a the right time suited to your lifestyle at the right spot. Josh is your assistant, that accompanies you throughout your day. It analyses your sleeping behavior, your calendar and your fitness activities as well as recommends you goals to be a healthy and long living person. You wake up in the morning for work, follow your morning routine and after a shower, you await your healthy breakfast menu with porridge and power food just at the time where you step out of the bathroom. How this is possible, will be explained in our repository.
-
 **Introduction**
 
-Text
+We are four students at the "Herman Hollerith Zentrum" (HHZ) in Böblingen and will be graduating with a master’s degree in Digital Business Management in 2020. As part of the course “Internet of Things” we got the task for an experimental research of new IoT living environments and the application of IoT development methods with a special emphasis on the Living Lab Process.
 
-**Our Name**
+More specifically, the project involves the demonstration of the "Replicator" as an IoT application ("The Restaurant at Home"), in which the daily routine is massively supported by the embedding of Smart Object Computers. The "Replicator" provides food and dishes on demand (using food cards or voice recognition) without perceiving the preparation but only the result:
 
-Text
+**Come'N'Eat**
+
+Your Fitness Food adapted to your lifestyle. Imagine a service, that serves you food based on analysing your behavior a the right time suited to your lifestyle at the right spot. Josh is your assistant, that accompanies you throughout your day. It analyses your sleeping behavior, your calendar and your fitness activities as well as recommends you goals to be a healthy and long living person. You wake up in the morning for work, follow your morning routine and after a shower, you await your healthy breakfast menu with porridge and power food just at the time where you step out of the bathroom. How this is possible, will be explained in our repository.
 
 **Procedure**
 
