@@ -2,8 +2,5 @@ The Product Vision Board is a canvas, derived from the Business Model Canvas, th
 
 ![](https://romanpichler.wpengine.com/wp-content/uploads/2013/12/The_Product_Vision_Board_31.05.17.jpg)
 
+Based on the previous Ideation Process and the correspondingly selected idea, the Product Vision Board was described in order to initiate the **innovation and product development process** for Come'N'Eat:
 
-
-
-
-The goal of the Product Vision Board is to initiate the **innovation and product development process**
