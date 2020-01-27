@@ -1,5 +1,5 @@
 ## Context Analysis
-It's 2020 and the IoT Hackathon at the Hermann Hollerith Zentrum looks into an utopian future that offers the chance to eliminate media breaks in the era of Internet of Things. In a world of growing food delivery services, many manual steps are still required to order food and enjoy it on the sofa at home. 
+It's 2020 and the IoT Hackathon at the Hermann Hollerith Zentrum looks into an utopian future that offers the chance to **eliminate media breaks in the era of Internet of Things**. In a world of **growing food delivery services**, many manual steps are still required to order food and enjoy it on the sofa at home. 
 
 ### As-Is Analysis 
 
