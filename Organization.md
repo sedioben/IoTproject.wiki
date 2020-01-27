@@ -1,12 +1,12 @@
 The team consists of the following four members:
 
-# **1. Oben-Torks, Sedi**
+**1. Oben-Torks, Sedi**
 
-# **2. Prigge, Frederik**
+**2. Prigge, Frederik**
 
-# **3. Reinbold, Marc.Philipp**
+**3. Reinbold, Marc.Philipp**
 
-# **4. Rößler, Lukas**
+**4. Rößler, Lukas**
 
 
 
