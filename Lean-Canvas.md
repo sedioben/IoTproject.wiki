@@ -6,3 +6,4 @@ The Lean Canvas consists of a total of **nine different fields** that describe h
 
 ## Come'N'Eat:
 
+![](https://github.com/sedioben/IoTproject/blob/master/LeanCanvas.png)
