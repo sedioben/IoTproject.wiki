@@ -1,13 +1,13 @@
 ## Context Analysis
-It's 2020 and the IoT Hackathon at the Hermann Hollerith Zentrum is looking into an utopian future that provides the chance of eliminating media breaks in the era of Internet of Things. In a world of food delivery services growing in the market, still there are many manual steps required to eat for food on your sofa. 
+It's 2020 and the IoT Hackathon at the Hermann Hollerith Zentrum looks into an utopian future that offers the chance to eliminate media breaks in the era of Internet of Things. In a world of growing food delivery services, many manual steps are still required to order food and enjoy it on the sofa at home. 
 
 ### As-Is Analysis 
 
-1) You are sitting in the office and would like to eat healthy food, but you don't have any clue
-2) You search through food delivery services, looking at different restaurants and food they offer in their menu
-3) You order via an app, but wait... You first must ensure, that you can get home to have a good timing. 
-4) The food delivery service comes to your home, you need to be available.
-5) You need to process by unpacking your food at home 
+1) You are sitting in the office and would like to eat healthy food, but you don't know which kind of food to get.
+2) You search through food delivery services by looking at different restaurants and the food they offer in their menus.
+3) You order via an app, but first you must ensure, that you can get home to have a good timing. 
+4) When the delivery service comes to you, you must be at home to take the order.
+5) The food must be unpacked in the apartment and put on a plate before you can start eating.
 
 ## Idea Generation 
 In the following, our Living Lab Process, we assessed the current situation and went into brainstorming of how IoT can solve our media breaks, that we are surrounded with. 
