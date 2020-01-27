@@ -12,7 +12,7 @@ It's 2020 and the IoT Hackathon at the Hermann Hollerith Zentrum is looking into
 ## Idea Generation 
 In the following, our Living Lab Process, we assessed the current situation and went into brainstorming of how IoT can solve our media breaks, that we are surrounded with. 
 
-![](https://github.com/sedioben/IoTproject/blob/master/bild8.png)
+![](https://github.com/sedioben/IoTproject/blob/master/Bild8.png)
 
 | Idea 1       | 
 | ------------- |
