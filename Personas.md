@@ -3,7 +3,7 @@ As fictitious users they are described with concrete **characteristics** such as
 
 ![](https://public-media.interaction-design.org/images/ux-daily/582daf7b3bcdd.jpg)
 
-## Come'N'Eat Personas
+## Come'N'Eat
 
 With the help of the defined [Product Vision Board](https://github.com/sedioben/IoTproject/wiki/Product-Vision-Board) and the target group explained, two **prototypes of the target group (personas)** for our service are described in detail below:
 
