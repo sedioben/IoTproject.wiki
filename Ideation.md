@@ -35,7 +35,8 @@ Breakfast scenario: Preparing breakfast always takes a long time. Especially in 
 A supermarket automatically fills up your fridge with food. On the basis of your calendar and your normal consumption, a forecast is made of how much you will need in the coming weeks and it is delivered to your fridge.
 
 ## Idea Ranking 
-In the following, we wanted do have a brief feedback, what idea is most feasible to consumers. Therefore, we started a ranking on sli.do, which ideas are most relevant to consumers.
+In the following, we wanted do have a brief feedback, what idea is most feasible to consumers. Therefore, we started a ranking on sli.do, which ideas are most relevant to consumers. Ideas were collected by potential consumers in our social environment.
+
 Bild
 
 
@@ -43,5 +44,6 @@ Bild
 **As an outcome, the idea 2 has been ranked as most relevant to our customers.**
 
 ## Idea for Living Lab 
+
 `Idea 2 You are a busy person and wish you did not have to worry about your dinner. You prefer to eat right after you come home from work. But what do you want to eat? Home Table Delivery will make suggestions and analyze your fitness data, calendar and geolocation. Based on your behavior, Alexa's suggested meal will be on the table when you get home!`
 
