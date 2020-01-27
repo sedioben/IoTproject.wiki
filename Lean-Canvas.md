@@ -2,7 +2,7 @@ The Lean Canvas is an **adaptation of the Business Model Canvas** by Alexander O
 
 The Lean Canvas consists of a total of **nine different fields** that describe how you create value for your customers with the company, how this value gets to your customers and how money can be earned with it. All in all it is defined to be a **fast, easy method** for start-up entrepreneurs to **plan and execute business models**:
 
-![](https://github.com/sedioben/IoTproject/blob/master/LeanCanvasPlain.png)
+![](https://github.com/sedioben/IoTproject/blob/master/LeanCanvasPlain.jpg)
 
 ## Come'N'Eat:
 
