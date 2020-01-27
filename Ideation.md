@@ -15,7 +15,9 @@ In the following, our Living Lab Process, we assessed the current situation and 
 
 * **Idea 1: Nutrition advice service**
 
-Delivery Everywhere suited to your diet. Your food will be delivered to you by us as your supplier, wherever you are. We make sure that you stick to your diet and that you get food at the optimal time and without extra effort. Depending on the progress of your diet and activities, your meal plan will be adjusted.
+    Delivery Everywhere suited to your diet. Your food will be delivered to you by us as your supplier, wherever you are. 
+    We make sure that you stick to your diet and that you get food at the optimal time and without extra effort. Depending 
+    on the progress of your diet and activities, your meal plan will be adjusted.
 
 * **Idea 2: Home-Table-Food delivery service**
 
