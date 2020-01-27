@@ -1,6 +1,6 @@
 The team consists of the following four members:
 
-![](C:\Users\Lukas\Desktop)
+![](https://drive.google.com/file/d/1JONTg6vI1LrK__ke_9N7GMYEqzyvB3rD/view?usp=sharing)
 
 
 
