@@ -5,7 +5,6 @@ The Lean Canvas consists of a total of **nine different fields** that describe h
 ![](https://github.com/sedioben/IoTproject/blob/master/LeanCanvasPlain.jpg)
 
 ## Come'N'Eat:
-
-All in all it is defined to be a **fast, easy method** for start-up entrepreneurs to **plan and execute business models**:
+Now that the Product Vision Board, the Personas and the Value Proposition Canvas have been defined, the next step is to develop the Lean Canvas for Come'N'Eat, to have a **fast, easy method**  to **plan and execute our business models**:
 
 ![](https://github.com/sedioben/IoTproject/blob/master/LeanCanvas.png)
