@@ -48,6 +48,6 @@ In the following, we wanted do have a brief feedback, what idea is most feasible
 
 ## Idea for Living Lab 
 
-Idea 2 (Home-Table-Food delivery service) has been selected as research object for the focus in Co-Creation and Exploration Phase: 
+Idea 2 (**"Home-Table-Food delivery service"**) has been selected as research object for the focus in Co-Creation and Exploration Phase: 
 
 You are a busy person and wish you did not have to worry about your dinner. You prefer to eat right after you come home from work. But what do you want to eat? Home Table Delivery will make suggestions and analyze your fitness data, calendar and geolocation. Based on your behavior, Alexa's suggested meal will be on the table when you get home!
