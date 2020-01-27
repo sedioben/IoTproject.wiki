@@ -26,6 +26,8 @@ The following figure visualizes the digital and physical value creation stages o
 
 ![](https://github.com/sedioben/IoTproject/blob/master/IoTArchitecture.png)
 
+**Hier muss das ganze noch in Fließtext eingefügt werden. Hier ein Beispiel von einer anderen Gruppe:! **
+
 According to Fleisch's architecture model, the physical thing is the table, the sensors and actuators are our NFC readers, name tags and seating plan, the connectivity is the NFC, USB and ethernet link between the devices. Analytics is not yet covered by our prototype other then the simple processing of the NFC reader information and distributing that information to the seating plan, name tags and triggering the email summary which represent our digital services.
 
 When looking at the physical layers of communication between the individual components of 9to5connect, the choice for the method of the table reading information from the badge was between WIFI, Bluetooth and NFC. For our use case we only need those two components to communicate within a few centimeters and the badges only work as passive communicators, therefore we selected Near Field Communication for our prototype. The NFC reader of the table, and the LED nametags are both communicating with the Raspberry Pi via USB.
