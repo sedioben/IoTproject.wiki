@@ -2,4 +2,4 @@ The Product Vision Board is a canvas, derived from the Business Model Canvas, th
 
 The goal of the Product Vision Board is to initiate the **innovation and product development process**. The purpose is not to describe the users, the product and the business model comprehensively or in detail, but to focus on the corresponding **assumptions**. 
 
-![](https://www.myagilepartner.com/blog/wp-content/uploads/2019/06/product-vision-board.jpg)
+![](https://romanpichler.wpengine.com/wp-content/uploads/2013/12/The_Product_Vision_Board_31.05.17.jpg)
