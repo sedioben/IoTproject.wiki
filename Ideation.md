@@ -3,9 +3,11 @@ It's 2020 and the IoT Hackathon at the Hermann Hollerith Zentrum looks into an u
 
 ### As-Is Analysis 
 
+The current process for ordering food via a delivery serivce is described below:
+
 1) You are sitting in the office and would like to eat healthy food, but you don't know which kind of food to get.
 2) You search through food delivery services by looking at different restaurants and the food they offer in their menus.
-3) You order via an app, but first you must ensure, that you can get home to have a good timing. 
+3) You order via an app, but first you must ensure that you can get home in time to be on site when the delivery service arrives.
 4) When the delivery service comes to you, you must be at home to take the order.
 5) The food must be unpacked in the apartment and put on a plate before you can start eating.
 
