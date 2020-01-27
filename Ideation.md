@@ -12,26 +12,20 @@ It's 2020 and the IoT Hackathon at the Hermann Hollerith Zentrum is looking into
 ## Idea Generation 
 In the following, our Living Lab Process, we assessed the current situation and went into brainstorming of how IoT can solve our media breaks, that we are surrounded with. 
 
-| Idea 1       | 
-| ------------- |
-| Delivery Everywhere suited to your diet. Your food will be delivered to you by us as your supplier, wherever you are. We make sure that you stick to your diet and that you get food at the optimal time and without extra effort. Depending on the progress of your diet and activities, your meal plan will be adjusted. |  You are a busy person and wish you did not have to worry about your dinner. You prefer to eat right after you come home from work. But what do you want to eat? Home Table Delivery will make suggestions and analyze your fitness data, calendar and geolocation. Based on your behavior, Alexa's suggested meal will be on the table when you get home! | Your Rendez-Vous will spontaneously stay at your home and you don't want to worry about breakfast. You tell Alexa what you would like to have for breakfast and when you will get up. The baker will deliver it to you. | With the help of the Smart Fridge, you can check what food is available in the fridge at home and then order it directly from Alexa from the corresponding / desired supplier (classic delivery service controlled by Alexa) | Breakfast scenario: Preparing breakfast always takes a long time. Especially in the morning you are usually pressed for time and therefore it would be a relief if the breakfast rolls could be pre-ordered the evening before via language assistants. The rolls are then on your doorstep the next morning. | A supermarket automatically fills up your fridge with food. On the basis of your calendar and your normal consumption, a forecast is made of how much you will need in the coming weeks and it is delivered to your fridge. |
 
-**Idea 1**
+* **Idea 1: Nutrition advice service**
 Delivery Everywhere suited to your diet. Your food will be delivered to you by us as your supplier, wherever you are. We make sure that you stick to your diet and that you get food at the optimal time and without extra effort. Depending on the progress of your diet and activities, your meal plan will be adjusted.
 
-**Idea 2**
+* **Idea 2: Home-Table-Food delivery service**
 You are a busy person and wish you did not have to worry about your dinner. You prefer to eat right after you come home from work. But what do you want to eat? Home Table Delivery will make suggestions and analyze your fitness data, calendar and geolocation. Based on your behavior, Alexa's suggested meal will be on the table when you get home!
 
-**Idea 3**
-Your Rendez-Vous will spontaneously stay at your home and you don't want to worry about breakfast. You tell Alexa what you would like to have for breakfast and when you will get up. The baker will deliver it to you.
-
-**Idea 4**
+* **Idea 3: Food ordering by voice**
 With the help of the Smart Fridge, you can check what food is available in the fridge at home and then order it directly from Alexa from the corresponding / desired supplier (classic delivery service controlled by Alexa)
 
-**Idea 5**
-Breakfast scenario: Preparing breakfast always takes a long time. Especially in the morning you are usually pressed for time and therefore it would be a relief if the breakfast rolls could be pre-ordered the evening before via language assistants. The rolls are then on your doorstep the next morning.
+* **Idea 4: Pre-ordered breakfast**
+Preparing breakfast always takes a long time. Especially in the morning you are usually pressed for time and therefore it would be a relief if the breakfast rolls could be pre-ordered the evening before via language assistants. The rolls are then on your doorstep the next morning.
 
-**Idea 6**
+* **Idea 5: Automatic reordering of food**
 A supermarket automatically fills up your fridge with food. On the basis of your calendar and your normal consumption, a forecast is made of how much you will need in the coming weeks and it is delivered to your fridge.
 
 ## Idea Ranking 
