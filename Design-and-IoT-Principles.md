@@ -5,8 +5,9 @@ TEXT
 <br>
 
 ## Embedding
+A fundamental principle of IoT solutions is to embed the technologies and associated services into real objects and processes. Although the computers are no longer perceived as such, the objects are still fully recognizable and usable. Thus, a seamless integration into the existing environment is achieved without media breaks or other recognizable interruptions.
 
-TEXT
+The Come'N'Eat service follows the concept of the embedded service. It aims to significantly reduce media disruptions within the food delivery process by creating a seamless E2E IoT solution where the food supplier delivers the prepared meal to the customer´s home and offers the customer a home dining experience.
 
 
 ## Invisibility 
