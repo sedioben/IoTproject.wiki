@@ -22,7 +22,7 @@ Physical part of a solution delivers the first direct and physical benefit to th
 
 ## Come'N'Eat
 
-In the following figure the digital and physical value creation stages of the Internet of Things application for the Come'N'Eat service are visualized:
+The following figure visualizes the digital and physical value creation stages of the Internet of Things application based on the model of Fleisch for the Come'N'Eat service: 
 
 ![](https://github.com/sedioben/IoTproject/blob/master/IoTArchitecture.png)
 
