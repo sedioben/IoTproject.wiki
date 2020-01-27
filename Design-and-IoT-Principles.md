@@ -23,9 +23,14 @@ The only GUI the user needs is in the selection of food suggestions.
 <br>
 
 ## Manual override
+With manual override, the user has the possibility to intervene manually. The system must recognize and accept this, so that the automatic settings are overwritten. 
 
-TEXT
+The Come'N'Eat Service meets the criteria of "Manual Override" for the following scenarios:
 
+* Manual setting of the delivery time by the customer
+* Rejection of the meal suggestions by the customer
+* Order of other meals than the suggested ones
+* Access authorization is withdrawn by the customer for the supplier 
 <br>
 
 ## Feedback
