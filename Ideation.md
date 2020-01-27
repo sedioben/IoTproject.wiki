@@ -21,19 +21,25 @@ In the following, our Living Lab Process, we assessed the current situation and 
 
 * **Idea 2: Home-Table-Food delivery service**
 
-You are a busy person and wish you did not have to worry about your dinner. You prefer to eat right after you come home from work. But what do you want to eat? Home Table Delivery will make suggestions and analyze your fitness data, calendar and geolocation. Based on your behavior, Alexa's suggested meal will be on the table when you get home!
+    You are a busy person and wish you did not have to worry about your dinner. You prefer to eat right after you come 
+    home from work. But what do you want to eat? Home Table Delivery will make suggestions and analyze your fitness data, 
+    calendar and geolocation. Based on your behavior, Alexa's suggested meal will be on the table when you get home!
 
 * **Idea 3: Food ordering by voice**
 
-With the help of the Smart Fridge, you can check what food is available in the fridge at home and then order it directly from Alexa from the corresponding / desired supplier (classic delivery service controlled by Alexa)
+    With the help of the Smart Fridge, you can check what food is available in the fridge at home and then order it 
+    directly from Alexa from the corresponding / desired supplier (classic delivery service controlled by Alexa)
 
 * **Idea 4: Pre-ordered breakfast**
 
-Preparing breakfast always takes a long time. Especially in the morning you are usually pressed for time and therefore it would be a relief if the breakfast rolls could be pre-ordered the evening before via language assistants. The rolls are then on your doorstep the next morning.
+    Preparing breakfast always takes a long time. Especially in the morning you are usually pressed for time and therefore 
+    it would be a relief if the breakfast rolls could be pre-ordered the evening before via language assistants. The rolls 
+    are then on your doorstep the next morning.
 
 * **Idea 5: Automatic reordering of food**
 
-A supermarket automatically fills up your fridge with food. On the basis of your calendar and your normal consumption, a forecast is made of how much you will need in the coming weeks and it is delivered to your fridge.
+    A supermarket automatically fills up your fridge with food. On the basis of your calendar and your normal consumption, 
+    a forecast is made of how much you will need in the coming weeks and it is delivered to your fridge.
 
 ## Idea Ranking 
 In the following, we wanted do have a brief feedback, what idea is most feasible to consumers. Therefore, we started a ranking on sli.do, which ideas are most relevant to consumers. Ideas were collected by potential consumers in our social environment.
