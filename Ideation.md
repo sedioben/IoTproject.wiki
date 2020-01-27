@@ -52,5 +52,5 @@ Idea 2 has been selected as research object for the focus in Co-Creation and Exp
 
 **Home-Table-Food delivery service:**
 
-`You are a busy person and wish you did not have to worry about your dinner. You prefer to eat right after you come home from work. But what do you want to eat? Home Table Delivery will make suggestions and analyze your fitness data, calendar and geolocation. Based on your behavior, Alexa's suggested meal will be on the table when you get home!`
+You are a busy person and wish you did not have to worry about your dinner. You prefer to eat right after you come home from work. But what do you want to eat? Home Table Delivery will make suggestions and analyze your fitness data, calendar and geolocation. Based on your behavior, Alexa's suggested meal will be on the table when you get home!
 
