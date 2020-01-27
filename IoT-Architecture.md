@@ -1,6 +1,6 @@
 In the Internet of Things, **digital business model patterns inevitably mix with those from the non-digital world** to form a **hybrid construct**, as is particularly evident from the value creation stages of an abstract Internet of Things application. Elgar Fleisch has developed a mulit-layer IoT architecture model based on the following five levels:
 
-* Level 1: 
+* Level 1:
   Physical Thing - Physical part of a solution delivers the first direct and physical benefit to the user.
 
 * Level 2: 
