@@ -3,3 +3,12 @@ Personas illustrate typical **representatives** of a target group. A persona has
 ![](https://public-media.interaction-design.org/images/ux-daily/582daf7b3bcdd.jpg)
 
 With the help of the defined Product Vision Board and the target group explained therein, two **prototypes of the target group (personas)** for our service are described in detail below:
+
+**Persona I:** 
+
+![](https://github.com/sedioben/IoTproject/blob/master/Persona_Marco.png)
+
+**Persona II:**
+
+![](https://github.com/sedioben/IoTproject/blob/master/Persona_Lena.png)
+
