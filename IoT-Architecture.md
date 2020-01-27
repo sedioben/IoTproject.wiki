@@ -1,3 +1,9 @@
+
+
+![](https://github.com/sedioben/IoTproject/blob/master/IoTArchitecture.png)
+
+
+
 Modell von Fleisch:
 
 Digital Services:
