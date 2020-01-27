@@ -5,7 +5,7 @@ As fictitious users they are described with concrete **characteristics** such as
 
 ## Come'N'Eat Target Personas
 
-With the help of the defined Product Vision Board and the target group explained therein, two **prototypes of the target group (personas)** for our service are described in detail below:
+With the help of the defined [Product Vision Board](https://github.com/sedioben/IoTproject/wiki/Product-Vision-Board) and the target group explained therein, two **prototypes of the target group (personas)** for our service are described in detail below:
 
 **Persona I:** 
 
