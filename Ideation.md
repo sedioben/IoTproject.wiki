@@ -37,7 +37,7 @@ A supermarket automatically fills up your fridge with food. On the basis of your
 ## Idea Ranking 
 In the following, we wanted do have a brief feedback, what idea is most feasible to consumers. Therefore, we started a ranking on sli.do, which ideas are most relevant to consumers. Ideas were collected by potential consumers in our social environment.
 
-![](https://github.com/sedioben/IoTproject/blob/master/Slido.png)
+![](https://github.com/sedioben/IoTproject/blob/master/Slido.PNG)
 
 
 
