@@ -2,7 +2,7 @@ The team consists of the following four members:
 
 **1. Oben-Torks, Sedi**
 
-Bild einfügen | Responsibilities: 
+![](https://github.com/sedioben/IoTproject/blob/master/Sedi.png) | Responsibilities: 
 
 **2. Prigge, Frederik**
 
