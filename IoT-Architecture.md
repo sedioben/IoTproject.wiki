@@ -1,21 +1,20 @@
 In the Internet of Things, **digital business model patterns inevitably mix with those from the non-digital world** to form a **hybrid construct**, as is particularly evident from the value creation stages of an abstract Internet of Things application. Elgar Fleisch has developed a mulit-layer IoT architecture model based on the following five levels:
 
-* Level 1:
-  Physical Thing - Physical part of a solution delivers the first direct and physical benefit to the user.
+* **Level 1: Physical Thing**
+  Physical part of a solution delivers the first direct and physical benefit to the user.
 
-* Level 2: 
-  Sensor/Actuator -  Adds a minicomputer with sensors and actuators to the physical thing.
+* **Level 2: Sensor/Actuator**
+  Adds a minicomputer with sensors and actuators to the physical thing.
 
-* Level 3: 
-  Connectivity - Provides the lower levels, especially sensors and actuators, with access to the Internet and thus global 
-  access. 
+* **Level 3: Connectivity**
+  Provides the lower levels, especially sensors and actuators, with access to the Internet and thus global access. 
 
-* Level 4: 
-  Analytics - Connectivity per se provides no added value. It collects, stores, plausibilises and classifies sensor data, 
+* **Level 4: Analytics**
+  Connectivity per se provides no added value. It collects, stores, plausibilises and classifies sensor data, 
   incorporates findings from other web services and calculates consequences for the actuators.
 
-* Level 5: 
-  Digital service - At this highest level, the possibilities from the lower levels are structured into digital services 
+* **Level 5: Digital services**
+  At this highest level, the possibilities from the lower levels are structured into digital services 
   and packed in a suitable form.
  
 ![](https://github.com/sedioben/IoTproject/blob/master/IOTArchitecture1.png)
