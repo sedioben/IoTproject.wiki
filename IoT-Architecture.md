@@ -3,7 +3,7 @@ In the Internet of Things, **digital business model patterns inevitably mix with
 * **Level 1: Physical Thing** <br>
 Physical part of a solution delivers the first direct and physical benefit to the user.
 
-* **Level 2: Sensor/Actuator** <br>
+* **Level 2: Sensor/Actuators** <br>
   Adds a minicomputer with sensors and actuators to the physical thing.
 
 * **Level 3: Connectivity** <br>
@@ -13,7 +13,7 @@ Physical part of a solution delivers the first direct and physical benefit to th
   Connectivity per se provides no added value. It collects, stores, plausibilises and classifies sensor data, 
   incorporates findings from other web services and calculates consequences for the actuators.
 
-* **Level 5: Digital services** <br>
+* **Level 5: Digital Services** <br>
   At this highest level, the possibilities from the lower levels are structured into digital services 
   and packed in a suitable form.
  
