@@ -39,4 +39,5 @@ Bild
 **As an outcome, the idea 2 has been ranked as most relevant to our customers.**
 
 ## Idea for Living Lab 
+`Idea 2 You are a busy person and wish you did not have to worry about your dinner. You prefer to eat right after you come home from work. But what do you want to eat? Home Table Delivery will make suggestions and analyze your fitness data, calendar and geolocation. Based on your behavior, Alexa's suggested meal will be on the table when you get home!`
 
