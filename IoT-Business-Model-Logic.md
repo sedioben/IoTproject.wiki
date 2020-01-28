@@ -2,7 +2,7 @@ Fundamental economical principles of IoT:
 
 IoT und die dazugehörigen Technologien schließen die Lücken zwischen dem Internet und der realen Welt.
 
-## Media-Breaks  und deren Überwindung
+## Media-Breaks
 ## Rebound Effect 
 ## High Resolution Sensing 
 ## Value Driver 
