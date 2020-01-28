@@ -1,12 +1,4 @@
-Description
 
 
-**Hypotheses**
-
-Text
-
-**Data collected**
-
-Text
-
+![](https://github.com/sedioben/IoTproject/blob/master/LivingLabExpar.png)
 
