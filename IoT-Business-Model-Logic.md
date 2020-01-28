@@ -1,6 +1,4 @@
-Fundamental economical principles of IoT:
-
-IoT und die dazugehörigen Technologien schließen die Lücken zwischen dem Internet und der realen Welt.
+In the following, the **fundamental economic principles of IoT** will be explained in more detail:
 
 ## Media-Breaks
 The Internet of Things and related technologies **bridge the gap between the Internet and the real world**. This dramatically reduces the cost of media disruptions. A media break occurs when **information is transferred between one medium**, e.g. the barcode, and **another medium**, e.g. a database. When physical things become computers, the media breaks **disappear** along with the **costs they cause**. In the case of a "self-cooking scenario", the following media breaks occur: 
