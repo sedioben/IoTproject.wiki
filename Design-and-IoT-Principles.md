@@ -12,7 +12,7 @@ The Come'N'Eat Service fulfills the criteria of "Invisibility" for the following
 
 * Analysis of health data for meal suggestions  
 * Automatic triggering of the order and delivery of the food
-* Just in Time adjustment of the delivery according to the geolocation of the customer
+* Auto-detection for Just-in-Time delivery according to the geolocation of the customer
 * Validation and authentication of the supplier and granting access to the customer's home
 
 The only GUI the user needs is in the selection of food suggestions.
