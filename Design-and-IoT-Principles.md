@@ -29,9 +29,9 @@ The Come'N'Eat Service fulfills the criteria of "Manual Override" for the follow
 * Access authorization for the supplier is withdrawn by the customer 
 
 ## Feedback
-The invisibility must not go so far that system states are no longer comprehensible. The principle of invisibility must be in accordance with the comprehensibility of the behaviour.
+Feedback means that the interaction of IoT is still traceable and the system behaviour is comprehensible. The principle of invisibility must be in accordance with the comprehensibility of the behaviour.
 
-The Come'N'Eat Service fulfills the criteria of "Manual Override" for the following scenarios:
+The Come'N'Eat Service fulfills the criteria of "Feedback" for the following scenarios:
 
 * Customer receives notifications about meal suggestions, triggering of the order, supplier entering the apartment, 
-   supplier leaving the apartment and when the meal is ready at home.
+  supplier leaving the apartment and when the meal is ready at home.
