@@ -5,7 +5,7 @@ Through the **co-creation** approach not only the innovation and research proces
 
 Living Lab can be characterized in multiple ways and serve several purposes. They are both **practice-driven organisations** that facilitate and foster open, collaborative innovation, as well as **real-life environments** or arenas, where both open innovation and user innovation processes can be studied and experimented with, and where new solutions are developed. 
 
-![living lab method](https://user-images.githubusercontent.com/40005434/41202191-bea95102-6cc5-11e8-9563-2520246815f4.PNG)
+![](https://github.com/sedioben/IoTproject/blob/master/LivingLab.png)
 
 The Living Lab Method consists of the following phases:
 
