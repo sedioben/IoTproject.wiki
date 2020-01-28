@@ -6,7 +6,7 @@
 [IoT Design Principles](https://github.com/sedioben/IoTproject/wiki/IoT-Design-Principles)<br>
 [IoT Architecture](https://github.com/sedioben/IoTproject/wiki/IoT-Architecture)<br>
 
-## **[Co Creation](https://github.com/sedioben/IoTproject/wiki/Co-Creation)**
+## **[Co-Creation](https://github.com/sedioben/IoTproject/wiki/Co-Creation)**
 * [Ideation](https://github.com/sedioben/IoTproject/wiki/Ideation)
 * [Product Vision Board](https://github.com/sedioben/IoTproject/wiki/Product-Vision-Board)
 * [Persona](https://github.com/sedioben/IoTproject/wiki/Personas)
