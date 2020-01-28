@@ -1,3 +1,5 @@
+## **Overview**
+![](https://github.com/sedioben/IoTproject/blob/master/Communication%20Behavior.png)
 ## **Gateway`ing**
 
 TEXT and Picture
