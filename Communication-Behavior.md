@@ -38,9 +38,9 @@ When looking at the data transport we see that we have following kinds of transp
 
 
 * Sporadic: 
-  *The cummunication between the NFC tag and the deliverers Smartphone
-  *The communication between the Nuki bridge and the Nuki lock
-  *The cummunication between the Nuki bridge and the Internet  
+  * The communication between the NFC tag and the deliverers Smartphone
+  * The communication between the Nuki bridge and the Nuki lock
+  * The communication between the Nuki bridge and the Internet  
 
 When looking at the physical layers of communication between the individual components of 9to5connect, the choice for the method of the table reading information from the badge was between WIFI, Bluetooth and NFC. For our use case we only need those two components to communicate within a few centimeters and the badges only work as passive communicators, therefore we selected Near Field Communication for our prototype. The NFC reader of the table, and the LED nametags are both communicating with the Raspberry Pi via USB.
 
