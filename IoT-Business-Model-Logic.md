@@ -35,15 +35,15 @@ The impact of high resolution Sensing leads to a **complete monitoring of all ob
 The value drivers for applications in the Internet of Things can be divided into the two classes **"Machine-to-Machine"** and **"User Integration"**. The M2M based approach aims at the **detection of objects and environments** for the **automated control of business models**. IoT technologies identify the object as a process participant (either discretely in terms of location and time or permanently), the sensors encompass the environmental conditions and thus ensure integrity and product origin. In comparison, the user integration process focuses on the Internet of Things providing **feedback to the users**, making processes and conditions visible and thus **influencing or changing the users' behaviour**. In the case of Come'N'Eat, the following value drivers can be identified:  
 
 * **Machine-to-Machine:** <br>
-  * NFC Tag -> Smartphone: <br>
+  * **NFC Tag towards Smartphone:** <br>
     Authentication of the delivery service to grant access to the customer´s home
-  * Nuki -> Alexa: <br>
+  * **Nuki towards Alexa:** <br>
     Trigger the welcome for the delivery service, when entering the apartment
 
 * **User Integration:** <br>
-  * Smartwatch/Smartphone -> Customer: <br> 
+  * **Smartwatch/Smartphone towards Customer:** <br> 
     Selection and ordering of the meal on the basis of the individual meal suggestions 
-  * Alexa -> Delivery Service: <br>
+  * **Alexa towards Delivery Service:** <br>
     Deliverer receives the information where the meal should be placed 
 
 ## Fleisch Formula
