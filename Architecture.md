@@ -1,15 +1,12 @@
-![Architecture: Rubi, the Robot (Iteration 1)](https://user-images.githubusercontent.com/40492979/42094686-d3bda026-7bb0-11e8-9d7b-7cfa24d085b3.jpg)
+## Come'N'Eat
 
-**Description:**
+The following figure visualizes the digital and physical value creation stages of the Internet of Things application based on the model of Fleisch for the Come'N'Eat service: 
 
-* Data Service Integration Layer:
-TEXT
+![](https://github.com/sedioben/IoTproject/blob/master/IoTArchitecture.png)
 
-* Process Engine Layer: 
-TEXT
-
-* Business Rule Layer:
-TEXT
-
-* Device Management Layer:
-TEXT
+According to Fleisch's architecture model, the physical things are the **watch from the customer** and the **lock at the door**. Sensors and actuators are the **NFC tags, the smartwatch and smartphone, the Nuki lock and the Amazon echo dot**. 
+The corresponding connectivity is realized through **NFC, WiFi, Cellular, Bluetooth and Ethernet**. 
+Because sensors and data is not much worth without analytics, we use a **AWS analytics service** to analyze the data and provide insights. <br><br>
+Our digital service consists of two main points: 
+* Analysis of the customers personal profile and nutrition preferences to create meal suggestions. 
+* Ordering the selected meal from the delivery service, planning the delivery and controlling access to the customers home to deliver the meal while the customer is away. 
