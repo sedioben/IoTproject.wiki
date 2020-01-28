@@ -1,12 +1,3 @@
-### Prototyping
-TEXT
 
 
-**Mock up**
-
-TEXT
-
-
-**Explore** 
-
-TEXT
+![](https://github.com/sedioben/IoTproject/blob/master/LivingLabExplo.png)
