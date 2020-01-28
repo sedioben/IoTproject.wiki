@@ -2,8 +2,22 @@
 ![](https://github.com/sedioben/IoTproject/blob/master/Communication%20Behavior.png)
 ## **Gateway`ing**
 
-TEXT and Picture
+Not every device in our setup is Internet capable. 
+Gateways are necessary for: 
+* The Amazon Echo --> The router is the gateway to the internet. 
+* The Nuki lock and the Nuki bridge --> The router is the gateway to the internet.
 
+Here is how the devices are organizing their connection to the internet: 
+* Smartphone and Smartwatch are connected through Bluetooth.
+* Smartphone and the Internet are connected through cellular.
+* Our Servers and the Internet are connected through WAN / LAN.
+* The Food delivery company and the Internet are connected through WAN / LAN.
+* The customers router and the Internet are connected through WAN / LAN.
+* The deliverer's Smartphone and the Internet are connected through cellular.
+* The deliverer's Smartphone and the NFC tag are connected through NFC.
+* Nuki lock and the Smartphone are connected through bluetooth.
+* Nuki lock and the Nuki bridge are connected through bluetooth (Ad hoc).
+* Amazon Echo and the router are connected through WLAN/LAN. 
 
 ## **Messaging**
 
@@ -41,7 +55,3 @@ When looking at the data transport we see that we have following kinds of transp
   * The communication between the NFC tag and the deliverers Smartphone
   * The communication between the Nuki bridge and the Nuki lock
   * The communication between the Nuki bridge and the Internet  
-
-When looking at the physical layers of communication between the individual components of 9to5connect, the choice for the method of the table reading information from the badge was between WIFI, Bluetooth and NFC. For our use case we only need those two components to communicate within a few centimeters and the badges only work as passive communicators, therefore we selected Near Field Communication for our prototype. The NFC reader of the table, and the LED nametags are both communicating with the Raspberry Pi via USB.
-
-The application will then use IP and TCP for the communication with the company contacts database and email server which is then accessible for the users via HTTPS
