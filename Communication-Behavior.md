@@ -27,7 +27,20 @@ Here is an overview of all the pull connections:
 
 ## Data Transport
 
-TEXT
+When looking at the data transport we see that we have following kinds of transport: 
+* Streaming: 
+  * The Data exchange between the Smartwatch and the Smartphone is constant and always present. 
+
+* Bulk:
+  * The Server and the Smart devices of the customer exchange much data in defined intervals. 
+  * The communication between the Amazon Echo and the Internet or its Servers are also bulk although they happen in undefined intervals, a bigger amount of data is exchanged.
+  * Communication between delivery company and our Servers.
+
+
+* Sporadic: 
+  *The cummunication between the NFC tag and the deliverers Smartphone
+  *The communication between the Nuki bridge and the Nuki lock
+  *The cummunication between the Nuki bridge and the Internet  
 
 When looking at the physical layers of communication between the individual components of 9to5connect, the choice for the method of the table reading information from the badge was between WIFI, Bluetooth and NFC. For our use case we only need those two components to communicate within a few centimeters and the badges only work as passive communicators, therefore we selected Near Field Communication for our prototype. The NFC reader of the table, and the LED nametags are both communicating with the Raspberry Pi via USB.
 
