@@ -6,6 +6,7 @@ User story mapping is a simple, collaborative exercise that helps you define you
 
 
 **Minimum Viable Product**
+
 A minimum viable product (MVP) is a development technique in which a new product is developed with sufficient features to satisfy early adopters. The final, complete set of features is only designed and developed after considering feedback from the product's initial users.
 
 
