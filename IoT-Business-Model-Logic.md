@@ -7,7 +7,7 @@ IoT und die dazugehörigen Technologien schließen die Lücken zwischen dem Inte
 ## High Resolution Sensing 
 ## Value Driver 
 ## Fleisch Formula
-On a very abstract level, the logic of business models in the Internet of Things can be reduced to a simple formula, the so-called "Fleisch formula". It describes the logic of IoT business models as a hybrid solution of physical products and digital services that can be expressed as follows: 
+On a very abstract level, the logic of business models in the Internet of Things can be reduced to a simple formula, the so-called "Fleisch formula". It describes the logic of **IoT business models as a hybrid solution of physical products and digital services** that can be expressed as follows: 
 
 ![](https://github.com/sedioben/IoTproject/blob/master/FleischFormelAllgemein.png)
 
