@@ -12,7 +12,7 @@ The Internet of Things and related technologies **bridge the gap between the Int
 * Set the table to eat the meal
 * Cleaning and tidying up the kitchen 
 
-With the help of the digital service **"Come'N'Eat"** the mentioned **media breaks can be solved** as follows: 
+With the digital service **"Come'N'Eat"** the mentioned **media breaks can be solved** as follows: 
 
 * Individual meal suggestions through analysis of the personal profile (healt data, fitness data, movement data, etc.)
 * Auto-detected Just-in-Time delivery by the delivery service
