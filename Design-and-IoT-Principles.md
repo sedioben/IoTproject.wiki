@@ -26,7 +26,7 @@ The Come'N'Eat Service fulfills the criteria of "Manual Override" for the follow
 * Manual setting of the delivery time by the customer
 * Rejection of the meal suggestions by the customer
 * Order of other meals than the suggested ones
-* Access authorization is withdrawn by the customer for the supplier 
+* Access authorization for the supplier is withdrawn by the customer 
 
 ## Feedback
 The invisibility must not go so far that system states are no longer comprehensible. The principle of invisibility must be in accordance with the comprehensibility of the behaviour.
