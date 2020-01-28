@@ -21,7 +21,7 @@ With the digital service **"Come'N'Eat"** the mentioned **media breaks can be so
 ## Rebound Effect 
 With an **automated acquisition of sensor data** at the object as well as at an **increasing number of locations**, the **transaction costs decrease**. The **price** for a sensor event thus **decreases** and it becomes more **attractive to record the current status much more often**, which is called the rebound effect. With Come'N'Eat the following scaling effects can be achieved:
 
-* The more customers that use our service, the cheaper the operation of our platform Come'N'Eat will be
+* With an increasing number of customers using our service, the operation of our platform will become cheaper
 * The more customers use the app, the better the recommendation engine works and enables higher quality meal suggestions
   resulting in more orders and transactions 
 
