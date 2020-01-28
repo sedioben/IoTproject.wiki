@@ -1,3 +1,5 @@
+## About us: 
+
 The team consists of the following four members:
 
 **1. Oben-Torks, Sedi**
@@ -17,3 +19,5 @@ Bild einfügen | Responsibilities:
 Bild einfügen | Responsibilities: 
 
 **Responsibilities:**
+
+## Tools and Equipments:
