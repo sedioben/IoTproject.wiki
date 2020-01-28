@@ -33,5 +33,5 @@ Feedback means that the interaction of IoT is still traceable and the system beh
 
 The Come'N'Eat Service fulfills the criteria of "Feedback" for the following scenarios:
 
-* Customer receives notifications about meal suggestions, triggering of the order, supplier entering the apartment, 
-  supplier leaving the apartment and when the meal is ready at home.
+* Customer receives notifications about meal suggestions, triggering of the order, deliverer entering and leaving the 
+  apartment and when the meal is ready for dining
