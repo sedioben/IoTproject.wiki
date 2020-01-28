@@ -26,7 +26,7 @@ The following figure visualizes the digital and physical value creation stages o
 
 ![](https://github.com/sedioben/IoTproject/blob/master/IoTArchitecture.png)
 
-According to Fleisch's architecture model, the physical things are the **watch from the customer** and the **lock at the door**. Sensors and actuators are the **NFC tags, the smartwatch and smartphone, the Nuki lock and the Amazon echo dot**. <br>
+According to Fleisch's architecture model, the physical things are the **watch from the customer** and the **lock at the door**. Sensors and actuators are the **NFC tags, the smartwatch and smartphone, the Nuki lock and the Amazon echo dot**. 
 The corresponding connectivity is realized through **NFC, WiFi, Cellular, Bluetooth and Ethernet**. 
 Because sensors and data is not much worth without analytics, we use a **AWS analytics service** to analyze the data and provide insights. <br><br>
 Our digital service consists of two main points: 
