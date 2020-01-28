@@ -23,4 +23,4 @@ We worked with the [Living Lab Method](https://github.com/sedioben/IoTproject/wi
 1. **Experimentation**
 1. **Evaluation**
 
-In total we run ** one iteration**. In the iteration we show the **architecture** of our mock up and explain the **communication behavior**. Finally, we produce an explanation **video** with focus on the Exploration phase as well as create a short **presentation** of the project.  
+Overall, we run **one iteration** as specified in the assignment. In the iteration we show the **architecture** of our mock up and explain the **communication behavior**. Finally, we produce an explanation **video** with focus on the Exploration phase as well as create a short **presentation** of the project.  
