@@ -3,6 +3,26 @@ Fundamental economical principles of IoT:
 IoT und die dazugehörigen Technologien schließen die Lücken zwischen dem Internet und der realen Welt.
 
 ## Media-Breaks
+The Internet of Things and related technologies **bridge the gap between the Internet and the real world**. This dramatically reduces the cost of media disruptions. A media break occurs when **information is transferred between one medium**, e.g. the barcode, and **another medium**, e.g. a database. When physical things become computers, the media breaks **disappear** along with the **costs they cause**. In the case of a "self-cooking scenario", the following media breaks occur: 
+
+* Selection of the meal to be cooked
+* Check wheter the groceries are available at home
+* Grocery shopping to get the missing groceries
+* Cooking and preparation of the selected meal 
+* Set the table to eat the meal
+* Cleaning and tidying up the kitchen 
+
+With the help of the digital service "Come'N'Eat" the mentioned media breaks can be solved as follows: 
+
+* Individual meal suggestions through analysis of the personal profile (healt data, fitness data, movement data, etc.)
+* Auto-detected Just-in-Time delivery by the delivery service
+* Direct delivery and placement of the meal in the dining room of the customer by the delivery service
+
+
+
+
+
+
 ## Rebound Effect 
 ## High Resolution Sensing 
 ## Value Driver 
