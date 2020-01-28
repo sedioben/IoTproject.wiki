@@ -10,3 +10,5 @@ Because sensors and data is not much worth without analytics, we use a **AWS ana
 Our digital service consists of two main points: 
 * Analysis of the customers personal profile and nutrition preferences to create meal suggestions. 
 * Ordering the selected meal from the delivery service, planning the delivery and controlling access to the customers home to deliver the meal while the customer is away. 
+
+An important note is that levels 1 to 5 cannot be created independently. Therefore the **connecting arrows** are drawn **bidirectionally**. A valuable IoT solution is usually not the addition of the levels, but an **integration that extends into the physical level**.
