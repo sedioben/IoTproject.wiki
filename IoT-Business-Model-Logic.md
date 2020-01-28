@@ -7,6 +7,7 @@ IoT und die dazugehörigen Technologien schließen die Lücken zwischen dem Inte
 ## High Resolution Sensing 
 ## Value Driver 
 ## Fleisch Formula
+On a very abstract level, the logic of business models in the Internet of Things can be reduced to a simple formula, the so-called "Fleisch formula". It states that the value of an IoT solution on the manufacturer's side consists of the **combination of a classic product** that has **not been linked to the Internet in the past** and which is **refined with IT**. This value unfolds on the customer side as the **benefit of the physical product and the associated digital services**.
 
 
  
