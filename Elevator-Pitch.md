@@ -1,2 +1,2 @@
 TEXT Entrepreneurship!
-![](ElevatorpitchIoT.jpg)
+![](https://github.com/sedioben/IoTproject/blob/master/ElevatorpitchIoT.jpg)
