@@ -37,8 +37,6 @@ Here is an overview of all the pull connections:
 * The deliverer's smartphone is pulling the authentication token from the NFC tag in front of the door (pull)
 * The Nuki bridge is pulling the current lock status from the Nuki lock.
 
-<br>
-
 ## Data Transport
 
 When looking at the data transport we see that we have following kinds of transport: 
