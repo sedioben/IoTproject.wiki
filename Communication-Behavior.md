@@ -1,5 +1,5 @@
 ## **Overview**
-![](https://github.com/sedioben/IoTproject/blob/master/IoT%20Architecture%20Full.png)
+![](https://github.com/sedioben/IoTproject/blob/master/CommunicationBehaviourFull.png)
 ## **Gateway`ing**
 
 Not every device in our setup is internet capable. 
