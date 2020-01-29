@@ -33,9 +33,7 @@
 * [Learnings](https://github.com/sedioben/IoTproject/wiki/learnings)
 
 
-## **[Video](https://github.com/sedioben/IoTproject/blob/master/Iot_Iteration_1.mp4)**
-
-
-
-
-## **[Presentation](https://github.com/sedioben/IoTproject/blob/master/IoT_Pr%C3%A4sentation_Brewbot_29062018.pdf)**
+## Extras
+*[Video](https://github.com/sedioben/IoTproject/blob/master/Iot_Iteration_1.mp4)
+*[Presentation](https://github.com/sedioben/IoTproject/blob/master/Pr%C3%A4sentation%20ComeNEat.pdf)
+*[Alexa Skill Routine](https://github.com/sedioben/IoTproject/blob/master/Alexa%20Skill%20Lieferant.m4a)
