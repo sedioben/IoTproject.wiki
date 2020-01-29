@@ -11,13 +11,13 @@ Therefore we have decided to explore the following three scene:
 2. Enter the home: As deliverer entering the receiver home via Smart lock and NFC authentication
 3. Get Information by Alexa: As deliverer getting information where to place the food 
 
-<hr>
+***
 
-## Choose Your Meal
+**Choose Your Meal**
 
-## Enter The Home
+**Enter The Home**
 
-## Get Information by Alexa
+**Get Information by Alexa**
 
 
 # Come 'N'Eat
