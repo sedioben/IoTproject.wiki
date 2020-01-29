@@ -1,1 +1,1 @@
-TEXT
+By using IoT technology to integrate an embedded feedback process, we expect the following improvement potential for Apiano and its customers.
