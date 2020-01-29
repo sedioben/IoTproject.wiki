@@ -34,6 +34,6 @@
 
 
 ## Extras
-*[Video](https://github.com/sedioben/IoTproject/blob/master/ComeNEat.m4v)
-*[Presentation](https://github.com/sedioben/IoTproject/blob/master/Pr%C3%A4sentation%20ComeNEat.pdf)
-*[Alexa Skill Routine](https://github.com/sedioben/IoTproject/blob/master/Alexa%20Skill%20Lieferant.m4a)
+* [Video](https://github.com/sedioben/IoTproject/blob/master/ComeNEat.m4v)
+* [Presentation](https://github.com/sedioben/IoTproject/blob/master/Pr%C3%A4sentation%20ComeNEat.pdf)
+* [Alexa Skill Routine](https://github.com/sedioben/IoTproject/blob/master/Alexa%20Skill%20Lieferant.m4a)
