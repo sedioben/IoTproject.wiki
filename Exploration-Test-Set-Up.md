@@ -1,3 +1,16 @@
+For our Experimentation we created a test scenario to derive specific test cases. This scenario will then be used to discover potential weeknesses/strengths of our product and confirm/deny our hyptheses. The focus of our test scenario is bisected to assure overall technical functionality and especially whether the realized solution fulfills the acceptance criteria.
+<br>
+<br>
+
+Conductive considerations
+In the Ideation section we thought about which feedback methods would be useful and practicable. Since we identified two points in the current order & payment process where feedback could be integrated, we also decided to test two feedback variations. It is important that the feedback variations are seamlessly embedded into the process and carried out using the Apiano Card without any media disruption or noticeable interruption.
+
+Therefore we have decided to explore the following two feedback variants:
+
+1. Star-Slider: Swipe Card on a reader until you reached the count of stars you want (maximum: 5 stars)
+2. Smiley-Box: Box with 4 inputs where you can put your card in (good, neutral, bad, no feedback)
+
+
 # Come 'N'Eat
 
 1. Data Collection for Recommendation Engine
