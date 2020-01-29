@@ -2,20 +2,20 @@
 ![](https://github.com/sedioben/IoTproject/blob/master/Communication%20Behavior.png)
 ## **Gateway`ing**
 
-Not every device in our setup is Internet capable. 
+Not every device in our setup is internet capable. 
 Gateways are necessary for: 
-* The Amazon Echo --> The router is the gateway to the internet. 
-* The Nuki lock and the Nuki bridge --> The router is the gateway to the internet.
+* The Amazon Echo -> The router is the gateway to the internet. 
+* The Nuki lock and the Nuki bridge -> The router is the gateway to the internet.
 
 Here is how the devices are organizing their connection to the internet: 
-* Smartphone and Smartwatch are connected through Bluetooth.
+* Smartphone and Smartwatch are connected through bluetooth.
 * Smartphone and the Internet are connected through cellular.
 * Our Servers and the Internet are connected through WAN / LAN.
-* The Food delivery company and the Internet are connected through WAN / LAN.
+* The food delivery company and the Internet are connected through WAN / LAN.
 * The customers router and the Internet are connected through WAN / LAN.
-* The deliverer's Smartphone and the Internet are connected through cellular.
-* The deliverer's Smartphone and the NFC tag are connected through NFC.
-* Nuki lock and the Smartphone are connected through bluetooth.
+* The deliverer's smartphone and the Internet are connected through cellular.
+* The deliverer's smartphone and the NFC tag are connected through NFC.
+* Nuki lock and the smartphone are connected through bluetooth.
 * Nuki lock and the Nuki bridge are connected through bluetooth (Ad hoc).
 * Amazon Echo and the router are connected through WLAN/LAN. 
 
@@ -31,10 +31,10 @@ Here is an overview of all the push connections:
 * The Amazon Echo sends the entered voice command from the delivery guy in order to process the commands (push)
 
 Here is an overview of all the pull connections: 
-* The Server pulls the current activity data and health data from the customer (pull)
-* The Server pulls the geo location of the customer in order to calculate the arrival time (pull)
-* The Server pulls the location of the delivery guy bringing the food (pull)
-* The deliverer's Smartphone is pulling the authentication token from the NFC tag in front of the door (pull)
+* The server pulls the current activity data and health data from the customer (pull)
+* The server pulls the geo location of the customer in order to calculate the arrival time (pull)
+* The server pulls the location of the delivery guy bringing the food (pull)
+* The deliverer's smartphone is pulling the authentication token from the NFC tag in front of the door (pull)
 * The Nuki bridge is pulling the current lock status from the Nuki lock.
 
 <br>
@@ -43,15 +43,15 @@ Here is an overview of all the pull connections:
 
 When looking at the data transport we see that we have following kinds of transport: 
 * Streaming: 
-  * The Data exchange between the Smartwatch and the Smartphone is constant and always present. 
+  * The data exchange between the smartwatch and the smartphone is constant and always present. 
 
 * Bulk:
-  * The Server and the Smart devices of the customer exchange much data in defined intervals. 
-  * The communication between the Amazon Echo and the Internet or its Servers are also bulk although they happen in undefined intervals, a bigger amount of data is exchanged.
-  * Communication between delivery company and our Servers.
-
+  * The server and the smart devices of the customer exchange much data in defined intervals. 
+  * The communication between the Amazon Echo and the internet or its servers are also bulk although they happen in 
+    undefined intervals, a bigger amount of data is exchanged.
+  * Communication between delivery company and our servers.
 
 * Sporadic: 
-  * The communication between the NFC tag and the deliverers Smartphone
+  * The communication between the NFC tag and the deliverer´s smartphone
   * The communication between the Nuki bridge and the Nuki lock
-  * The communication between the Nuki bridge and the Internet  
+  * The communication between the Nuki bridge and the internet  
