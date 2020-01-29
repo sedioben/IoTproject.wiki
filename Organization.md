@@ -7,12 +7,12 @@ The team consists of the following four members with the corresponding responsib
 ## Tools and Equipments
 The following tools and equipment were used for the individual components of the assignment:
 
-* Document <br>
+* **Document <br>**
   * Microsoft Office (Word, Excel, Powerpoint)
   * StoriesOnBoard 
   * Slido
 
-* Prototype <br>
+* **Prototype <br>**
   * Amazon Echo 
   * Nuki Lock (including Bridge)
   * NFC Tags
@@ -31,7 +31,7 @@ The following tools and equipment were used for the individual components of the
 * [Presentation](https://github.com/sedioben/IoTproject/blob/master/IoT_Pr%C3%A4sentation_Brewbot_29062018.pdf) <br>
   * Microsoft Office (Powerpoint)
 
-* Collaboration and Organisation <br>
+* **Collaboration and Organisation <br>**
   * Slack 
   * Google Drive
   * GitHub
