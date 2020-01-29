@@ -11,7 +11,9 @@ More specifically, the project involves the demonstration of the **"Replicator" 
 
 **Come'N'Eat**
 
-Vorstellung der Idee
+Imagine you are Marco, a tech-savy manager, who is working day long. Food is important for him, but even more severe is his need for healthy, fresh food. Once he saw Star Trek in his childhood, he is obsessed with the idea of having a food replicator. What if the Internet of Things realizes his dream? 
+
+**We welcome you to our Smart Living Lab for your Restaurant at Home. Discover with us the potential of IoT and its underlying concepts for realizing new and innovative IoT-based services.**
 
 **Procedure**
 
@@ -21,7 +23,4 @@ We worked with the [Living Lab Method](https://github.com/sedioben/IoTproject/wi
 1. **Experimentation**
 1. **Evaluation**
 
-In total we run **XXX iterations**. In each iteration we show the **architecture** of our mock up and explain the **communication behavior**. Finally, we produce an explainer **video** with focus on the Exploration phase as well as create a short **presentation** of the project.  
-
-
-
+Overall, we run **one iteration** as specified in the assignment. In the iteration we show the **architecture** of our mock up and explain the **communication behavior**. Finally, we produce an explanation **video** with focus on the Exploration phase as well as create a short **presentation** of the project.  
