@@ -20,8 +20,9 @@
 * [User Story Mapping](https://github.com/sedioben/IoTproject/wiki/User-Story-Mapping)
 * [Architecture](https://github.com/sedioben/IoTproject/wiki/Architecture)
 * [Communication Behavior](https://github.com/sedioben/IoTproject/wiki/Communication-Behavior)
-* [Exploration Test Set-Up](https://github.com/sedioben/IoTproject/wiki/Exploration-Test-Set-Up)
 * [Mock Up](https://github.com/sedioben/IoTproject/wiki/Mock-Up)
+* [Exploration Test Set-Up](https://github.com/sedioben/IoTproject/wiki/Exploration-Test-Set-Up)
+
 
 ## **[Experimentation](https://github.com/sedioben/IoTproject/wiki/Experimentation)**
 * [Living Lab Set-up](https://github.com/sedioben/IoTproject/wiki/living-lab)
