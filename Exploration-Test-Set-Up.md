@@ -30,8 +30,8 @@ When the deliverer is entering the apartment, the deliverer has to say the phras
 
 _Voice Coordination_          | 
 :-------------------------:|
-![](https://xinnomixstore.ch/856-large_default/amazon-echo-dot-3-gen-intelligenter-lautsprecher-mit-alexa-anthrazit-stoff.jpg)|
-[Alexa Skill Routine](https://github.com/sedioben/IoTproject/blob/master/Alexa%20Skill%20Lieferant.m4a){ width=50% }|
+![](https://xinnomixstore.ch/856-large_default/amazon-echo-dot-3-gen-intelligenter-lautsprecher-mit-alexa-anthrazit-stoff.jpg){ width=50% }|
+[Alexa Skill Routine](https://github.com/sedioben/IoTproject/blob/master/Alexa%20Skill%20Lieferant.m4a)|
 
 # Come 'N'Eat
 
