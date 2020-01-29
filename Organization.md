@@ -18,16 +18,19 @@ The following tools and equipment were used for the individual components of the
   * NFC Reader and Writer
   * Smartphone 
 
-* Mock-Ups <br>
+* [Mock Up](https://github.com/sedioben/IoTproject/wiki/Mock-Up) <br>
   * Proto.IO
 
-* Video <br>
+* [Video](https://github.com/sedioben/IoTproject/blob/master/Iot_Iteration_1.mp4) <br>
   * Smartphone 
   * Gimbal
   * Adobe Premiere
   * Simpleshow.hand
 
-* Collaboration and Storage <br>
+* [Presentation](https://github.com/sedioben/IoTproject/blob/master/IoT_Pr%C3%A4sentation_Brewbot_29062018.pdf) <br>
+  * Microsoft Office (Powerpoint)
+
+* Collaboration and Organisation <br>
   * Slack 
   * Google Drive
   * GitHub
