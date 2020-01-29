@@ -7,6 +7,8 @@ We are four students at the "Herman Hollerith Zentrum" (HHZ) in Böblingen and w
 
 More specifically, the project involves the demonstration of the **"Replicator" as an IoT application** ("The Restaurant at Home"), in which the daily routine is massively supported by the embedding of Smart Object Computers. The "Replicator" provides food and dishes on demand (using food cards or voice recognition) without perceiving the preparation but only the result:
 
+![](https://github.com/sedioben/IoTproject/blob/master/Replikator.jpg)
+
 
 **Come'N'Eat**
 
