@@ -29,7 +29,7 @@
 
 ## **[Evaluation](https://github.com/sedioben/IoTproject/wiki/Evaluation)**
 * [Validation](https://github.com/sedioben/IoTproject/wiki/validation)
-* [Expected Outcome](https://github.com/sedioben/IoTproject/wiki/outcome)
+* [Expected Outcome](https://github.com/sedioben/IoTproject/wiki/Outcome)
 * [Learnings](https://github.com/sedioben/IoTproject/wiki/learnings)
 
 
