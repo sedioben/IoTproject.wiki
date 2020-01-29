@@ -2,9 +2,7 @@
 
 The team consists of the following four members with the corresponding responsibilities: 
 
-
-
-**Responsibilities:**
+![](https://github.com/sedioben/IoTproject/blob/master/Organization.png)
 
 ## Tools and Equipments:
 The following tools and equipment were used for the individual components of the assignment:
