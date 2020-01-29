@@ -12,12 +12,15 @@ Therefore we have decided to explore the following three scene setups:
 
 Based on the user's personal profile, the user receives meal suggestions on their smartphone or smartwatch. Thereafter the user decides for a meal that he or she would like to eat when arriving at home.
 
-Choose Meal           |  Order Conirmation
+_Order_          |  _Conirmation_
 :-------------------------:|:-------------------------:
 ![](https://github.com/sedioben/IoTproject/blob/master/MealOrder.jpg)  |  ![](https://github.com/sedioben/IoTproject/blob/master/MealOrder2.jpg)
 
 **Enter The Home**
 The deliverer is at the front door at the customer's house. With the deliverer's smartphone, it authenticates the order and the deliverer via NFC at the door. Thereafter automatically the smart lock opens.
+_Authorization Pending_          |  _Authorization Successful_
+:-------------------------:|:-------------------------:
+![](https://github.com/sedioben/IoTproject/blob/master/Authentication%20Pending.jpg)  |  ![](https://github.com/sedioben/IoTproject/blob/master/Authentication%20Successful.jpg)
 
 **Get Information by Alexa**
 When the deliverer is entering the apartment, the deliverer has to say the phrase "Alexa, I am deliverer". Amazon Alexa will respond, greets the deliverer and coordinates the deliverer where to place the food and drinks. 
