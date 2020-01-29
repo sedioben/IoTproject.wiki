@@ -9,6 +9,7 @@ Therefore we have decided to explore the following three scene setups:
 ***
 
 **Choose Your Meal**
+
 Based on the user's personal profile, the user receives meal suggestions on their smartphone or smartwatch. Thereafter the user decides for a meal that he or she would like to eat when arriving at home.
 
 **Enter The Home**
