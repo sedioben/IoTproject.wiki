@@ -10,6 +10,7 @@ The following tools and equipment were used for the individual components of the
 * Document <br>
   * Microsoft Office (Word, Excel, Powerpoint)
   * StoriesOnBoard 
+  * Slido
 
 * Prototype <br>
   * Amazon Echo 
