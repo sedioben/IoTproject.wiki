@@ -15,4 +15,17 @@ An important note is that levels 1 to 5 cannot be created independently. Therefo
 
 ## Network Organisation and Structure
 
+In our IoT set up we have the following network organizations and structures: 
+* The Smartphone and the Smartwatch are connected via bluetooth in a star topology.
+* The Smartphone and the Internet are connected through cellular which is also organized in a star topology
+* The Internet any our backend service are connected through Wide Area Network / LAN which is also organized in a star topology
+* The Internet and the food delivery are connected through Wide Area Network / LAN which is also organized in a star topology
+* The food delivery driver with the Internet are connected through cellular which is also organized in a star topology
+* Nuki lock with the Nuki bridge are organized in a bluetooth ad hoc topology
+* Nuki bridge with the router are connected through ethernet / wifi which is also organized in a star topology
+* Amazon Echo with the router are connected through ethernet which is organized in a star topology
+* The router with the Internet are connected through Wide Area Network / LAN which is organized in a star topology
+
 ## Operation Mode
+
+The only operation mode which is not 'infrastructure' is the operation mode between the Nuki door lock and the Nuki bridge. 
