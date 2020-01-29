@@ -30,22 +30,8 @@ When the deliverer is entering the apartment, the deliverer has to say the phras
 
 _Voice Coordination_          | 
 :-------------------------:|
-![](https://xinnomixstore.ch/856-large_default/amazon-echo-dot-3-gen-intelligenter-lautsprecher-mit-alexa-anthrazit-stoff.jpg?s=50)|
-[Alexa Skill Routine](https://github.com/sedioben/IoTproject/blob/master/Alexa%20Skill%20Lieferant.m4a)|
-
-# Come 'N'Eat
-
-1. Data Collection for Recommendation Engine
-2. Trigger Order 
-3. Backend service communicates with delivery service
-4. Food Delivery Coordination 
-   - Feedback from Supplier (Food Availability)
-   - Coordination with Driver
-5. Tracking of Driver
-6. Driver Authentication via NFC at Front Door
-7. Authorization of Entry via Smart Lock
-8. Smart Lock triggers Alexa Skill 
-9. Alexa Skill coordinates with Driver 
+<img src="https://xinnomixstore.ch/856-large_default/amazon-echo-dot-3-gen-intelligenter-lautsprecher-mit-alexa-anthrazit-stoff.jpg" width="50%" height="50%">|
+[Alexa Skill Routine (Audio)](https://github.com/sedioben/IoTproject/blob/master/Alexa%20Skill%20Lieferant.m4a)|
 
 
 
