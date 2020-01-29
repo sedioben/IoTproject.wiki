@@ -1,4 +1,4 @@
-## Come'N'Eat
+## IoT Stacks (Fleisch)
 
 The following figure visualizes the digital and physical value creation stages of the Internet of Things application based on the model of Fleisch for the Come'N'Eat service: 
 
@@ -12,3 +12,7 @@ Our digital service consists of two main points:
 * Ordering the selected meal from the delivery service, planning the delivery and controlling access to the customers home to deliver the meal while the customer is away. 
 
 An important note is that levels 1 to 5 cannot be created independently. Therefore the **connecting arrows** are drawn **bidirectionally**. A valuable IoT solution is usually not the addition of the levels, but an **integration that extends into the physical level**.
+
+## Network organisation and structure
+
+## Operation mode
