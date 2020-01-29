@@ -17,6 +17,7 @@ _Order_          |  _Conirmation_
 ![](https://github.com/sedioben/IoTproject/blob/master/MealOrder.jpg)  |  ![](https://github.com/sedioben/IoTproject/blob/master/MealOrder2.jpg)
 
 **Enter The Home**
+
 The deliverer is at the front door at the customer's house. With the deliverer's smartphone, it authenticates the order and the deliverer via NFC at the door. Thereafter automatically the smart lock opens.
 
 _Authorization Pending_          |  _Authorization Successful_
@@ -24,9 +25,13 @@ _Authorization Pending_          |  _Authorization Successful_
 ![](https://github.com/sedioben/IoTproject/blob/master/Authentication%20Pending.jpg)  |  ![](https://github.com/sedioben/IoTproject/blob/master/Authentication%20Successful.jpg)
 
 **Get Information by Alexa**
-When the deliverer is entering the apartment, the deliverer has to say the phrase "Alexa, I am deliverer". Amazon Alexa will respond, greets the deliverer and coordinates the deliverer where to place the food and drinks. 
 
+When the deliverer is entering the apartment, the deliverer has to say the phrase "Alexa, I am deliverer". Amazon Alexa will respond, greets the deliverer and coordinates the deliverer where to place the food and drinks.
 
+_Voice Coordination_          | 
+:-------------------------:|
+![](https://xinnomixstore.ch/856-large_default/amazon-echo-dot-3-gen-intelligenter-lautsprecher-mit-alexa-anthrazit-stoff.jpg)|
+[Alexa Skill Routine](https://github.com/sedioben/IoTproject/blob/master/Alexa%20Skill%20Lieferant.m4a)|
 
 # Come 'N'Eat
 
