@@ -5,10 +5,19 @@ For our Experimentation we created a test scenario to derive specific test cases
 Conductive considerations
 In the Ideation section we thought about which feedback methods would be useful and practicable. Since we identified two points in the current order & payment process where feedback could be integrated, we also decided to test two feedback variations. It is important that the feedback variations are seamlessly embedded into the process and carried out using the Apiano Card without any media disruption or noticeable interruption.
 
-Therefore we have decided to explore the following two feedback variants:
+Therefore we have decided to explore the following three scene:
 
-1. Star-Slider: Swipe Card on a reader until you reached the count of stars you want (maximum: 5 stars)
-2. Smiley-Box: Box with 4 inputs where you can put your card in (good, neutral, bad, no feedback)
+1. Choose your Meal: Using the app to choose a meal and start an order
+2. Enter the home: As deliverer entering the receiver home via Smart lock and NFC authentication
+3. Get Information by Alexa: As deliverer getting information where to place the food 
+
+<hr>
+
+## Choose Your Meal
+
+## Enter The Home
+
+## Get Information by Alexa
 
 
 # Come 'N'Eat
