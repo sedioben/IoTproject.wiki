@@ -13,6 +13,6 @@ Our digital service consists of two main points:
 
 An important note is that levels 1 to 5 cannot be created independently. Therefore the **connecting arrows** are drawn **bidirectionally**. A valuable IoT solution is usually not the addition of the levels, but an **integration that extends into the physical level**.
 
-## Network organisation and structure
+## Network Organisation and Structure
 
-## Operation mode
+## Operation Mode
