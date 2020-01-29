@@ -1,6 +1,6 @@
 ## About us: 
 
-The team consists of the following four members:
+The team consists of the following four members with the corresponding responsibilities: 
 
 **1. Oben-Torks, Sedi**
 
