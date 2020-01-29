@@ -1,15 +1,10 @@
-For our Experimentation we created a test scenario to derive specific test cases. This scenario will then be used to discover potential weeknesses/strengths of our product and confirm/deny our hyptheses. The focus of our test scenario is bisected to assure overall technical functionality and especially whether the realized solution fulfills the acceptance criteria.
-<br>
-<br>
+In the Ideation section, we thought about which specific scenes are crucial to point out our solution idea and the regarding IoT concepts for our lab environment. Since we identified up to several process steps in the Come'N'Eat Service for our user and deliverer, we decided to set up three scenes to show the first prototype.
 
-Conductive considerations
-In the Ideation section we thought about which feedback methods would be useful and practicable. Since we identified two points in the current order & payment process where feedback could be integrated, we also decided to test two feedback variations. It is important that the feedback variations are seamlessly embedded into the process and carried out using the Apiano Card without any media disruption or noticeable interruption.
+Therefore we have decided to explore the following three scene setups:
 
-Therefore we have decided to explore the following three scene:
-
-1. Choose your Meal: Using the app to choose a meal and start an order
-2. Enter the home: As deliverer entering the receiver home via Smart lock and NFC authentication
-3. Get Information by Alexa: As deliverer getting information where to place the food 
+1. Choose your Meal: _Using the app to choose a meal and start an order._
+2. Enter the home: _As deliverer entering the receiver home via Smart lock and NFC authentication._
+3. Get Information by Alexa: _As deliverer getting information on where to place the food._
 
 ***
 
