@@ -8,7 +8,7 @@ The current process for ordering food via a delivery serivce is described below:
 ![](https://github.com/sedioben/IoTproject/blob/master/AsIs.png)
 
 ## Idea Generation 
-In the following, our Living Lab Process, we assessed the current situation and went into brainstorming of how IoT can solve our media breaks, that we are surrounded with. 
+In the following, our Living Lab Process, we assessed the **current situation** and went into **brainstorming** of how IoT can **solve our media breaks**, that we are surrounded with. 
 
 
 * **Idea 1: Nutrition advice service**
@@ -40,7 +40,7 @@ In the following, our Living Lab Process, we assessed the current situation and 
     a forecast is made of how much you will need in the coming weeks and it is delivered to your fridge.
 
 ## Idea Ranking 
-In the following, we wanted do have a brief feedback, what idea is most feasible to consumers. Therefore, we started a ranking on sli.do, which ideas are most relevant to consumers. Ideas were collected by potential consumers in our social environment.
+In the following, we wanted do have a **brief feedback**, what idea is most feasible to consumers. Therefore, we started a **ranking on sli.do**, which ideas are most relevant to consumers. Ideas were ranked by potential consumers in our social environment.
 
 ![](https://github.com/sedioben/IoTproject/blob/master/SlidoSelection1.png)
 
