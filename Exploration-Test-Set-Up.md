@@ -18,6 +18,7 @@ _Order_          |  _Conirmation_
 
 **Enter The Home**
 The deliverer is at the front door at the customer's house. With the deliverer's smartphone, it authenticates the order and the deliverer via NFC at the door. Thereafter automatically the smart lock opens.
+
 _Authorization Pending_          |  _Authorization Successful_
 :-------------------------:|:-------------------------:
 ![](https://github.com/sedioben/IoTproject/blob/master/Authentication%20Pending.jpg)  |  ![](https://github.com/sedioben/IoTproject/blob/master/Authentication%20Successful.jpg)
