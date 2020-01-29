@@ -17,9 +17,9 @@ Imagine you are Marco, a tech-savy manager, who is working day long. Food is imp
 ## Procedure
 
 We worked with the [Living Lab Method](https://github.com/sedioben/IoTproject/wiki/Living-Lab-Method) consists of four phases:
-1. **Co-Creation**
-1. **Exploration**
-1. **Experimentation**
-1. **Evaluation**
+1. **[Co-Creation](https://github.com/sedioben/IoTproject/wiki/Co-Creation)**
+1. **[Exploration](https://github.com/sedioben/IoTproject/wiki/Exploration)**
+1. **[Experimentation](https://github.com/sedioben/IoTproject/wiki/Experimentation)**
+1. **[Evaluation](https://github.com/sedioben/IoTproject/wiki/Evaluation)**
 
 Overall, we run **one iteration** as specified in the assignment. In the iteration we show the **architecture** of our mock up and explain the **communication behavior**. Finally, we produce an explanation **video** with focus on the Exploration phase as well as create a short **presentation** of the project.  
