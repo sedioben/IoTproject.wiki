@@ -12,4 +12,4 @@ Voice Assistant coordinates deliverer for meal placement and leaving the flat
 
 Nowadays, many customers lack the confidence to let the delivery service into their home because they are not familiar with the foreign environment, do not know in which rooms they are allowed to move and where to put the food. In order for the delivery serivce to know where to put the meal and  to be able to orientate itself in the apartment, a voice assistant offers a simple but effective possibility. For this reason, we have hypothesized that a voice assistant can be used to ensure optimal coordination with the deliverer for food delivery and to ensure that the delivery service has left the apartment after a certain time.
 
-
+The test runs will be explained in detail in the chapter ""
