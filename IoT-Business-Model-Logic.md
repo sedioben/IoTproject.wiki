@@ -24,7 +24,7 @@ With an **automated acquisition of sensor data** at the object as well as at an 
   resulting in more orders and transactions 
 
 ## High-Resolution Sensing 
-The impact of high-resolution Sensing leads to a **complete monitoring of all objects of a business process in real-time**, if the inspection can be performed at any location and independently. In the case of Come'N'Eat, the following parts of the service can be monitored in real-time: 
+The impact of high-resolution Sensing leads to a **complete monitoring of all objects of a business process in real-time** if the inspection can be performed at any location and independently. In the case of Come'N'Eat, the following parts of the service can be monitored in real-time: 
 
 * Seamless monitoring of user eating behavior and eating habits
 * Seamless monitoring of the delivery chain 
