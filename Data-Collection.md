@@ -7,6 +7,7 @@ As part of the Experimentation Phase an extensive testing provides a foundation 
 * Survey of Test Lab participants
   * the survey assesses the experience of participants using the replicator from a consumer perspective. The question asked is "How likeley do you perceive Come'N'eat delivery to fulfill a food replicator value proposition" 
      * Value Proposition: 
+
 (1) Create new food delivery experience, that brings food to your table at home 
 (2) Personalized user profiles with individual meal suggestions and user experience
 
