@@ -8,7 +8,7 @@ The team consists of the following four members with the corresponding responsib
 The following tools and equipment were used for the individual components of the assignment:
 
 * **[Document](https://github.com/sedioben/IoTproject/wiki) <br>**
-  * Microsoft Office (Word, Excel, Powerpoint) | StoriesOnBoard | Slido
+  * Microsoft Office (Word, Excel, Powerpoint) | StoriesOnBoard | Sli.do | GoogleForms
 
 * **[Prototype](https://github.com/sedioben/IoTproject/wiki/Exploration-Test-Set-Up) <br>**
   * Amazon Echo | Nuki Lock (including Bridge) | NFC Tags | NFC Reader and Writer | Smartphone | Smartwatch 
