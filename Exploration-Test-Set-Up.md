@@ -1,4 +1,4 @@
-In the [Ideation](https://github.com/sedioben/IoTproject/wiki/Ideation) section, we thought about which specific scenes are crucial to point out our solution idea and the IoT concepts for our lab environment. Since we identified up to nine process steps in the **Come'N'Eat** Service for our user and deliverer, we decided to set up **three scenes to show the first prototype in a mock-up**.
+In the [Ideation](https://github.com/sedioben/IoTproject/wiki/Ideation) section, we thought about which specific scenes are crucial to point out our solution idea and the IoT concepts for our lab environment. Since we identified up to nine process steps in the **Come'N'Eat** Service for our user and deliverer, we decided to set up **three scenes to show the first prototype in a [**Mock-Up**](https://github.com/sedioben/IoTproject/wiki/Mock-Up).
 
 We have decided to explore the following three scene setups:
 
