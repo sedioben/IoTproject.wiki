@@ -9,7 +9,7 @@ More specifically, the project involves the demonstration of the **"Replicator" 
 
 ## Come'N'Eat
 
-Imagine you are Marco, a tech-savy manager, who is working day long. Food is important for him, but even more severe is his need for healthy, fresh food. Once he saw Star Trek in his childhood, he is obsessed with the idea of having a food replicator. What if the Internet of Things realizes his dream? 
+Imagine you are Marco, a tech-savy manager, who is working day long. Food is important for him, but even more severe is his need for healthy, fresh food. Once he saw Star Trek in his childhood, he is obsessed with the idea of having a food replicator. What if IoT realizes his dream? 
 
 ![](https://github.com/sedioben/IoTproject/blob/master/ComeNEatLogo.png)
 
