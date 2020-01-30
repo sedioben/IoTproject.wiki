@@ -32,3 +32,4 @@ The evaluation phase is the most critical step in the whole living lab process b
 Source: <br> 
 [1] https://www.ausmt.org/index.php/AUSMT/article/view/134/117
 [2] https://u4iot.eu/pdf/U4IoT_LivingLabMethodology_Handbook.pdf
+[3] Schumacher, J.; Feurstein, K.: Living labs – a new multi-stakeholder approach to user integration, Presented at the 3rd International Conference on Interoperability of Enterprise Systems and Applications (I-ESA'07), Funchal, Madeira, Portugal, 2007.
