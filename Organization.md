@@ -14,7 +14,7 @@ The following tools and equipment were used for the individual components of the
   * Amazon Echo | Nuki Lock (including Bridge) | NFC Tags | NFC Reader and Writer | Smartphone | Smartwatch 
 
 * **[Mock Up](https://github.com/sedioben/IoTproject/wiki/Mock-Up)** <br>
-  * Proto.IO
+  * Proto.IO | Amazon Alexa Skill Blueprints
 
 * **[Video](https://github.com/sedioben/IoTproject/blob/master/ComeNEat.m4v)** <br>
   * Smartphone | Gimbal | Adobe Premiere | Simpleshow.com
