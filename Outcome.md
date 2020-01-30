@@ -20,3 +20,28 @@ Because the feedback process is integrated into the existing ordering and paymen
 
 4. Feedback should lead to actions
 Guests and user are willing to give feedback. They used to do. But on the other the invest of feedback awakes expectations. The interview results in the experimentation phase confirm that the Smart Apiano Feedback Service feels more customer oriented. But this needs proof points. Without visible actions for improvement this positiv effect could be turn back. 
+
+
+## Identified Issues 
+
+The biggest drawback was the use of 9to5connect at meetings with media breaks. If the meeting takes place not only locally but also as a telephone or video conference, the IT-based service for the participants who are not present is missing. In addition, the users want additional information, such as a photo of the contact data in the mail to be able to associate the name with a face and the first name.
+
+Integration of telephone & video conferences
+First and last name visible
+Users need an additional photo to the contact information in order to connect them better with the conversations in the meeting.
+Integration of phonetic features.
+Integrate function that allows the user to edit the receiver list of the contact summary after the end of the meeting manually
+The aim of the evaluation phase is to improve the service or the product with the results of the experimental phase. Therefore, the next step must be a second iteration in which the issues identified here are addressed.
+
+
+----
+Next Calc and Clean
+Next refill water
+Next refill coffee beans
+Feedback options for responsible coffee consumption
+Status and schedules available
+Due to interviews and our observations we identied several new issues. Users want to have a status display, which shows the current status of the coffee machine and the planned maintenance interruptions like calc and clean or refill water or coffee beans. Moreover, users remarked that a feedback option would be nice to have for healthy advices. For more comfort it should be possible to see, at which time the coffee machine is busy and which would be the best time spot for have brewed the own coffee.
+
+These issues can be evaluated into the next iteration.
+
+We analyzed the gathered data of the test phase.
