@@ -20,7 +20,7 @@ The basic requirements of meal suggestions are to provide a user with the inform
 The basic requirement of Meal Selection is to provide scheduling of meal delivery as well as the auto-detection when a user is leaving his work to home for just-in-time delivery.
 
 **3. Meal Coordination** <br>
-The basic requirement of Meal Coordination is the commissioning of the meal to a service deliverer meeting the requirements of just-in-time delivery.
+The basic requirement of Meal Coordination is the commissioning of the meal for a service deliverer meeting the requirements of just-in-time delivery.
 
 **4. Meal Delivery** <br>
 The basic requirement of Meal Delivery is to enable the deliverer entering the home, which is enabled by an application providing address and authentication information. 
