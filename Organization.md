@@ -16,7 +16,7 @@ The following tools and equipment were used for the individual components of the
 * **[Mock Up](https://github.com/sedioben/IoTproject/wiki/Mock-Up)** <br>
   * Proto.IO | Amazon Alexa Skill Blueprints
 
-* **[Video](https://github.com/sedioben/IoTproject/blob/master/ComeNEat.m4v)** <br>
+* **[Video](https://github.com/sedioben/IoTproject/blob/master/ComeNEat.mp4)** <br>
   * Smartphone | Gimbal | Adobe Premiere | Simpleshow.com
 
 * **[Presentation](https://github.com/sedioben/IoTproject/blob/master/Pr%C3%A4sentation%20ComeNEat.pdf)** <br>
