@@ -2,7 +2,7 @@ By using IoT technology to automatically suggest meals to our customers and to i
 
 1. Identification of potential for improvement in time arrangement:
 
-* Through Come'N'Eat the customer doesn't have to waste a thought on what he or she is going to cook in the evening after work. The app takes that sorrow and allows the customer to have more quality time with family and friends or other stuff which are important to our client. 
+Through Come'N'Eat the customer doesn't have to waste a thought on what he or she is going to cook in the evening after work. The app takes that sorrow and allows the customer to have more quality time with family and friends or other stuff which are important to our client. 
 Come'N'Eat takes care of the meals of our customer, so that one doesn't have to do following tasks: 
  * Select the meal
  * Shop the groceries
