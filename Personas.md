@@ -5,13 +5,10 @@ As fictitious users they are described with concrete **characteristics** such as
 
 ## Come'N'Eat
 
-With the help of the defined [Product Vision Board](https://github.com/sedioben/IoTproject/wiki/Product-Vision-Board) and the target group explained, two **prototypes of the target group (personas)** for our service are described in detail below:
+With the help of the defined [Product Vision Board](https://github.com/sedioben/IoTproject/wiki/Product-Vision-Board) and the target group explained the **prototypes of the target group (personas)** for our service is described in detail below:
 
-**Persona I:** 
+**Persona**
 
 ![](https://github.com/sedioben/IoTproject/blob/master/Persona_Marco.png)
 
-**Persona II:**
-
-![](https://github.com/sedioben/IoTproject/blob/master/Persona_Lena.png)
 
