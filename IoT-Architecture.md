@@ -1,6 +1,6 @@
 ## IoT Stacks (Fleisch)
 
-The following figure visualizes the digital and physical value-creation stages of the Internet of Things application based on the IoT stacks of Fleisch for the Come'N'Eat service: 
+The following figure visualizes the digital and physical value-creation stages of the Internet of Things application based on the IoT stacks of Fleisch for the Come'N'Eat service: [1]
 
 ![](https://github.com/sedioben/IoTproject/blob/master/IoTArchitecture.png)
 
@@ -29,3 +29,8 @@ In our IoT set up we have the following network organizations and structures:
 ## Operation Mode
 
 The only operation mode which is not 'infrastructure' is the operation mode between the Nuki door lock and the Nuki bridge. 
+
+***
+
+Source: <br>
+[1] https://www.iot-lab.ch/wp-content/uploads/2014/09/GM-im-IOT_Bosch-Lab-White-Paper.pdf
