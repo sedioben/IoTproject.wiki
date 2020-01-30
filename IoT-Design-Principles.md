@@ -40,3 +40,8 @@ The Come'N'Eat Service fulfills the criteria of "Feedback" for the following sce
 
 * Customer receives notifications about meal suggestions, triggering of the order, deliverer entering and leaving the 
   apartment and when the meal is ready for dining
+
+***
+
+Source: <br> 
+[1] Decker, C.: Lecturer Slides (2019)
