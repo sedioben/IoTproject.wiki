@@ -1,4 +1,4 @@
-User story mapping is a simple, collaborative exercise that helps you define your user’s journey with your product, where any gaps exist, and what it could be. In other words, it’s a way to move out of feature prioritization and keeps the user’s needs and actual use cases upfront. <br>
+User story mapping is a simple, collaborative exercise that helps you **define your user’s journey** with your product, where any gaps exist, and what it could be. In other words, it’s a way to **move out of feature prioritization** and keeps the **user’s needs** and actual use cases **upfront**. <br>
 
 ![](https://github.com/sedioben/IoTproject/blob/master/UserStoryMapping1.png)
 ![](https://github.com/sedioben/IoTproject/blob/master/UserStoryMapping2.png)
@@ -7,7 +7,7 @@ User story mapping is a simple, collaborative exercise that helps you define you
 
 ## Minimum Viable Product
 
-A minimum viable product (MVP) is a development technique in which a new product is developed with sufficient features to satisfy early adopters. The final, complete set of features is only designed and developed after considering feedback from the product's initial users. Our MVP as part of Come'N'Eat follows the idea of a set of features that enables the core processes fulfilling the value proposition and EPICs to provide just-in-time meal delivery to the customer:
+A minimum viable product (MVP) is a **development technique** in which a **new product is developed with sufficient features** to satisfy early adopters. The final, complete set of features is only designed and developed after considering feedback from the product's initial users. Our MVP as part of Come'N'Eat follows the idea of a set of features that enables the core processes fulfilling the value proposition and EPICs to provide just-in-time meal delivery to the customer:
 
 ![](https://github.com/sedioben/IoTproject/blob/master/UserStoryMapping1.png)
 
