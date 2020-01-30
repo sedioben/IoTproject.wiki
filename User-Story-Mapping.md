@@ -13,34 +13,17 @@ A minimum viable product (MVP) is a development technique in which a new product
 Our MVP as part of Come'N'Eat follows the idea of a set of features that enables the core processes fulfilling the value proposition and EPICs to provide just-in-time meal delivery to the customer. 
 
 
-**1. Meal Recommendation** 
-´
-The basic requirements of Meal Recommendation are to provide a user the information, what meals can be delivered to him and give him the choice to decide or dismiss a meal. 
+**1. Meal Recommendation** <br>
+The basic requirements of meal suggestions are to provide a user with the information, what meals can be delivered to him and give him the choice to decide or dismiss a meal. 
 
-**2. Meal Selection**
-
+**2. Meal Selection** <br>
 The basic requirement of Meal Selection is to provide scheduling of meal delivery as well as the auto-detection when a user is leaving his work to home for just-in-time delivery.
 
-**3. Meal Coordination**
-
+**3. Meal Coordination** <br>
 The basic requirement of Meal Coordination is the commissioning of the meal to a service deliverer meeting the requirements of just-in-time delivery.
 
-**4. Meal Delivery**
-
+**4. Meal Delivery** <br>
 The basic requirement of Meal Delivery is to enable the deliverer entering the home, which is enabled by an application providing address and authentication information. 
 
-**5. Meal Placement**
-
+**5. Meal Placement** <br>
 The basic requirement of Meal Placement is to guide the user in a department for placing a meal in a defined place.
-
-
-
-***
-
-
-**MVP**
-
-TEXT
-
-
-
