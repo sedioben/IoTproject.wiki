@@ -2,7 +2,7 @@
 **The validation of the living lab iteration was successful, as both hypotheses are completed and no occurrences indicate invalidity.** 
 
  
-## **Hypothesis 1:** <br>
+## **Hypothesis 1** <br>
 _Use of IoT devices in the incumbent delivery service enables end-to-end delivery experience with replicator effect_
 
 **Technical Validation of Architecture to identify existing media breaks (Fleisch):**
@@ -15,7 +15,7 @@ _Use of IoT devices in the incumbent delivery service enables end-to-end deliver
 
 After showing the service of Come'N'Eat to 10 participants in our Smart Living Lab, the total net promoter score was 9.0. The likeliness of fulfilling the food replicator value proposition with 9 Promoters and 1 Passive. 
 
-## **Hypothesis 2:** <br>
+## **Hypothesis 2** <br>
 _Voice Assistant coordinates deliverer for meal placement and leaving the flat_
 
 **Number of successful meal placement by test deliverer**
