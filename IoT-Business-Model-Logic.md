@@ -1,7 +1,9 @@
 In the following, the **fundamental economic principles of IoT** will be explained in more detail:
 
 ## Media-Breaks
-The Internet of Things and related technologies **bridge the gap between the Internet and the real world**. This dramatically reduces the cost of media disruptions. A media break occurs when **information is transferred between one medium**, e.g. the barcode, and **another medium**, e.g. a database. When physical things become computers, the media breaks **disappear** along with the **costs they cause**. In the case of a "self-cooking scenario", the following media breaks occur: 
+The Internet of Things and related technologies **bridge the gap between the Internet and the real world**. This dramatically reduces the cost of media disruptions. A media break occurs when **information is transferred between one medium**, e.g. the barcode, and **another medium**, e.g. a database. When physical things become computers, the media breaks **disappear** along with the **costs they cause**. [1]
+
+In the case of a "self-cooking scenario", the following media breaks occur: 
 
 * Selection of the meal to be cooked
 * Check whether the groceries are available at home
@@ -56,4 +58,5 @@ It states that the value of an IoT solution on the manufacturer's side consists 
 ***
 
 Sources:
-[1] Decker, C.: Lecturer Slides: Chapter 06 - IoT BusinessModels (2019)
+[1] https://wirtschaftslexikon.gabler.de/definition/medienbruch-51830
+[2] Decker, C.: Lecturer Slides: Chapter 06 - IoT BusinessModels (2019)
