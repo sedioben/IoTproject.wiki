@@ -1,7 +1,7 @@
 The Living Lab is a **systematic user-centered research method** for developing and exploring new ideas. 
-Through the **co-creation** approach not only the innovation and research processes are combined but also that users and stakeholder e.g. partners and designers participate and work together in this phase. By doing this, the goal is to gain **access to users' ideas, experiences and knowledge** based on their daily needs and desires related to IoT applications, products, and services. The users also participate by **generating ideas, innovative concepts** and bringing in the **associated hardware or software**. Therefore, it enables research groups to improve and create value in products, services or IoT applications.
+Through the **co-creation** approach not only the innovation and research processes are combined but also that users and stakeholder e.g. partners and designers participate and work together in this phase. By doing this, the goal is to gain **access to users' ideas, experiences and knowledge** based on their daily needs and desires related to IoT applications, products, and services. The users also participate by **generating ideas, innovative concepts** and bringing in the **associated hardware or software**. Therefore, it enables research groups to improve and create value in products, services or IoT applications.[3]
 
-Living Lab can be characterized in multiple ways and serve several purposes. They are both **practice-driven organizations** that facilitate and foster open, collaborative innovation, as well as **real-life environments** or arenas, where both open innovation and user innovation processes can be studied and experimented with, and where new solutions are developed. 
+Living Lab can be characterized in multiple ways and serve several purposes. They are both **practice-driven organizations** that facilitate and foster open, collaborative innovation, as well as **real-life environments** or arenas, where both open innovation and user innovation processes can be studied and experimented with, and where new solutions are developed. [3]
 
 ![](https://github.com/sedioben/IoTproject/blob/master/LivingLab.png)
 
@@ -30,6 +30,6 @@ The evaluation phase is the most critical step in the whole living lab process b
 ***
 
 Source: <br> 
-[1] https://www.ausmt.org/index.php/AUSMT/article/view/134/117
-[2] https://u4iot.eu/pdf/U4IoT_LivingLabMethodology_Handbook.pdf
+[1] https://www.ausmt.org/index.php/AUSMT/article/view/134/117 <br>
+[2] https://u4iot.eu/pdf/U4IoT_LivingLabMethodology_Handbook.pdf <br>
 [3] Schumacher, J.; Feurstein, K.: Living labs – a new multi-stakeholder approach to user integration, Presented at the 3rd International Conference on Interoperability of Enterprise Systems and Applications (I-ESA'07), Funchal, Madeira, Portugal, 2007.
