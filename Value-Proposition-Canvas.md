@@ -7,7 +7,7 @@ On the right side, the Value Proposition Canvas describes a specific customer se
 
 ## Come'N'Eat:
 
-With the input of our [Product Vision Board](https://github.com/sedioben/IoTproject/wiki/Product-Vision-Board) including our **vision, target groups, needs, product and value** and the definition of our two [Persona](https://github.com/sedioben/IoTproject/wiki/Personas) “Marco” and “Lena”**, we tried to get a deeper understanding of the customer groups by using the Value Proposition Canvas.
+With the input of our [Product Vision Board](https://github.com/sedioben/IoTproject/wiki/Product-Vision-Board) including our **vision, target groups, needs, product and value** and the definition of our [Persona](https://github.com/sedioben/IoTproject/wiki/Personas) “Marco”**, we tried to get a deeper understanding of the customer groups by using the Value Proposition Canvas.
 
 One the one hand it helped us to identify the customer tasks, that they try to solve for our scenario, the problems that they have to overcome to complete the tasks and the benefits that are demanded and desired by our customers. On the other hand, we got a closer look at the services that are relevant for our customer group, the offerings we can give them to solve their problems and the benefits that we are providing with our services:
 
