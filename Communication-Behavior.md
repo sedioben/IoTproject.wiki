@@ -1,6 +1,6 @@
 ## **Overview**
 ![](https://github.com/sedioben/IoTproject/blob/master/CommunicationBehaviourFull.png)
-## **Gateway`ing**
+## **Gateways**
 
 Not every device in our setup is internet capable. 
 **Gateways are necessary for:** 
