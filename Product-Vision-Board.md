@@ -9,7 +9,7 @@ Furthermore, it shows:
 
 The purpose is not to describe the users, the product and the business model comprehensively or in detail, but to focus on the corresponding **assumptions**. [1]
 
-![](https://romanpichler.wpengine.com/wp-content/uploads/2013/12/The_Product_Vision_Board_31.05.17.jpg) [1]
+![](https://romanpichler.wpengine.com/wp-content/uploads/2013/12/The_Product_Vision_Board_31.05.17.jpg)
 
 ## Come'N'Eat:
 Based on the previous **[Ideation Process](https://github.com/sedioben/IoTproject/wiki/Ideation)** and the correspondingly selected idea, the Product Vision Board was defined in order to initiate the **innovation and product development process** for **Come'N'Eat**:
