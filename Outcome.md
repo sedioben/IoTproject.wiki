@@ -8,10 +8,10 @@ By allowing customers to evaluate their waiting time directly at the food counte
 2. Increase in the quality and choice of the food:
 During the checkout process, customers evaluate the quality of the food. By linking this feedback to the food booked on the Apiano card, Apiano can identify potential for improvement in the food preparation process. For example, they could find out:
 
-Which food is the most popular and highest rated food.
-Which food is often bought but poorly rated. This could be an indication that it is a popular food, but the recipe should be revised.
-Which food is rarely bought and is poorly rated. This food could be taken off the menu, for example.
-More detailed data allow a better planning. So that even until the late evening hours guest have the full choice.
+* Which food is the most popular and highest rated food.
+* Which food is often bought but poorly rated. This could be an indication that it is a popular food, but the recipe should be revised.
+* Which food is rarely bought and is poorly rated. This food could be taken off the menu, for example.
+* More detailed data allow a better planning. So that even until the late evening hours guest have the full choice.
 
  
 3. Customers can give feedback without media disruption
