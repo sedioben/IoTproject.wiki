@@ -17,11 +17,11 @@ Alexa Skill Blueprints is a service for individual use as well as sharing with p
 
 * How can I...?
 
-![](https://github.com/sedioben/IoTproject/blob/master/AlexaBlue4.jpeg)
+![](https://github.com/sedioben/IoTproject/blob/master/AlexaBlue4.jpg)
 
 * Contact Information
 
-![](https://github.com/sedioben/IoTproject/blob/master/AlexaBlue3.jpeg)
+![](https://github.com/sedioben/IoTproject/blob/master/AlexaBlue3.jpg)
 
 **Introduction after skill activation as well as communication when closing a skill can be defined**
 
