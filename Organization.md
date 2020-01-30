@@ -11,7 +11,7 @@ The following tools and equipment were used for the individual components of the
   * Microsoft Office (Word, Excel, Powerpoint) | StoriesOnBoard | Slido
 
 * **Prototype <br>**
-  * Amazon Echo | Nuki Lock (including Bridge) | NFC Tags | NFC Reader and Writer | Smartphone 
+  * Amazon Echo | Nuki Lock (including Bridge) | NFC Tags | NFC Reader and Writer | Smartphone | Smartwatch 
 
 * [Mock Up](https://github.com/sedioben/IoTproject/wiki/Mock-Up) <br>
   * Proto.IO
