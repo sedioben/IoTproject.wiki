@@ -63,7 +63,7 @@ It states that the value of an IoT solution on the manufacturer's side consists 
 
 ***
 
-Sources:
-[1] https://wirtschaftslexikon.gabler.de/definition/medienbruch-51830
-[2] Decker, C.: Lecturer Slides: Chapter 06 - IoT BusinessModels (2019)
-[3] https://www.iot-lab.ch/wp-content/uploads/2014/09/GM-im-IOT_Bosch-Lab-White-Paper.pdf
+Sources: <br>
+[1] https://wirtschaftslexikon.gabler.de/definition/medienbruch-51830 <br>
+[2] Decker, C.: Lecturer Slides: Chapter 06 - IoT BusinessModels (2019) <br>
+[3] https://www.iot-lab.ch/wp-content/uploads/2014/09/GM-im-IOT_Bosch-Lab-White-Paper.pdf <br>
