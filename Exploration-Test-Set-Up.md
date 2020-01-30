@@ -14,7 +14,7 @@ _Order_          |  _Confirmation_
 :-------------------------:|:-------------------------:
 ![](https://github.com/sedioben/IoTproject/blob/master/MealOrder.jpg)  |  ![](https://github.com/sedioben/IoTproject/blob/master/MealOrder2.jpg)
 
-## Enter The Home
+## Enter the Home
 
 The deliverer is at the front door at the customer's house. With the deliverer's smartphone, it authenticates the order and the deliverer via NFC at the door. Thereafter automatically the smart lock opens.
 
