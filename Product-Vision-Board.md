@@ -1,5 +1,5 @@
 
-The Product Vision Board is a canvas, derived from the Business Model Canvas, that captures the initial ideas and assumptions for a new product. It describes, visualises and validates the **product vision** and the product strategy. 
+The Product Vision Board is a canvas, derived from the Business Model Canvas, that captures the initial ideas and assumptions for a new product. It describes, visualizes and validates the **product vision** and the product strategy. 
 
 Furthermore, it shows: 
 - who should use and **buy the product (target group)**, 
