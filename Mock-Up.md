@@ -16,7 +16,6 @@ Walk through the screens:
 
 ## Come'N'Eat Smartwatch App
 ![](https://github.com/sedioben/IoTproject/blob/master/Mockup_Watch.jpeg)
-
 - **Order Screen:** The user can choose from different meal suggestions and select the preferred one. The user can abort the whole action with a manual override through clicking on the 'Dismiss' button. If the meals don't match the wish of the customer, he has the possibility of entering an own wish. 
 
 - **Confirmation Screen:** Once the order is done and the customer selected a meal, the order will be confirmed with this screen. Here the user can choose between location auto detect or set up a manual time when the food should be delivered.
