@@ -11,9 +11,9 @@ More specifically, the project involves the demonstration of the **"Replicator" 
 
 Imagine you are Marco, a tech-savy manager, who is working day long. Food is important for him, but even more severe is his need for healthy, fresh food. Once he saw Star Trek in his childhood, he is obsessed with the idea of having a food replicator. What if IoT realizes his dream? 
 
-![](https://github.com/sedioben/IoTproject/blob/master/ComeNEatLogo.png)
-
 **We welcome you to our Smart Living Lab for your Restaurant at Home. Discover with us the potential of IoT and its underlying concepts for realizing new and innovative IoT-based services.**
+
+![](https://github.com/sedioben/IoTproject/blob/master/ComeNEatLogo.png)
 
 # Procedure
 
