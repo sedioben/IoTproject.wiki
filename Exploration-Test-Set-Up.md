@@ -31,7 +31,7 @@ When the deliverer is entering the apartment, the deliverer has to say the phras
 _Voice Coordination_          | 
 :-------------------------:|
 <img src="https://xinnomixstore.ch/856-large_default/amazon-echo-dot-3-gen-intelligenter-lautsprecher-mit-alexa-anthrazit-stoff.jpg" width="50%" height="50%">|
-[Alexa Skill Routine (Audio)](https://github.com/sedioben/IoTproject/blob/master/Alexa%20Skill%20Lieferant.m4a)|
+[Alexa Skill Routine (Audio-Download)](https://github.com/sedioben/IoTproject/blob/master/Alexa%20Skill%20Lieferant.m4a)|
 
 
 
