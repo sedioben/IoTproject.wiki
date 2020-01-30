@@ -1,5 +1,7 @@
-Text
 
+**The validation of the living lab iteration was successful, as both hypotheses are completed and no occurrences indicate invalidity.** 
+
+ 
 ## **Hypothesis 1:** <br>
 _Use of IoT devices in the incumbent delivery service enables end-to-end delivery experience with replicator effect_
 
