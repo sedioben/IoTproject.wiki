@@ -7,7 +7,7 @@ Not every device in our setup is internet capable.
 * The Amazon Echo -> The router is the gateway to the internet. 
 * The Nuki lock and the Nuki bridge -> The router is the gateway to the internet.
 
-**Devices are organizing their connection to the internet: **
+**Devices are organizing their connection to the internet:**
 * Smartphone and Smartwatch are connected through bluetooth.
 * Smartphone and the Internet are connected through cellular.
 * Our Servers and the Internet are connected through WAN / LAN.
@@ -40,16 +40,16 @@ When it comes to messaging, we often have both in our set up - push and pull.
 ## Data Transport
 
 When looking at the data transport we see that we have following kinds of transport: 
-* Streaming: 
+* **Streaming:**
   * The data exchange between the smartwatch and the smartphone is constant and always present. 
 
-* Bulk:
+* **Bulk:**
   * The server and the smart devices of the customer exchange much data in defined intervals. 
   * The communication between the Amazon Echo and the internet or its servers are also bulk although they happen in 
     undefined intervals, a bigger amount of data is exchanged.
   * Communication between delivery company and our servers.
 
-* Sporadic: 
+* **Sporadic:**
   * The communication between the NFC tag and the deliverer´s smartphone
   * The communication between the Nuki bridge and the Nuki lock
   * The communication between the Nuki bridge and the internet  
