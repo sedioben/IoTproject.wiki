@@ -30,7 +30,7 @@ The evaluation phase is the most critical step in the whole living lab process b
 ***
 
 Source: 
-[ausmt](https://www.ausmt.org/index.php/AUSMT/article/view/134/117),
-[Wikipedia](https://en.wikipedia.org/wiki/Living_lab),
-[U4IoT](https://u4iot.eu/pdf/U4IoT_LivingLabMethodology_Handbook.pdf),
-[Lecture Slides](https://kfrusrv2.reutlingen-university.de/moodle/login/index.php)
+[1] [ausmt](https://www.ausmt.org/index.php/AUSMT/article/view/134/117),
+[2] [Wikipedia](https://en.wikipedia.org/wiki/Living_lab),
+[3] [U4IoT](https://u4iot.eu/pdf/U4IoT_LivingLabMethodology_Handbook.pdf),
+[4] [Lecture Slides](https://kfrusrv2.reutlingen-university.de/moodle/login/index.php)
