@@ -17,10 +17,10 @@ The following tools and equipment were used for the individual components of the
   * Proto.IO
 
 * [Video](https://github.com/sedioben/IoTproject/blob/master/Iot_Iteration_1.mp4) <br>
-  * Smartphone | Gimbal | Adobe Premiere | Simpleshow.hand
+  * Smartphone | Gimbal | Adobe Premiere | Simpleshow.com
 
 * [Presentation](https://github.com/sedioben/IoTproject/blob/master/IoT_Pr%C3%A4sentation_Brewbot_29062018.pdf) <br>
-  * Microsoft Office (Powerpoint)
+  * Microsoft Office (Powerpoint)|Proto.io
 
 * **Collaboration and Organisation <br>**
   * Slack | Google Drive | GitHub
