@@ -13,7 +13,7 @@ Imagine you are Marco, a tech-savy manager, who is working day long. Food is imp
 
 **We welcome you to our Smart Living Lab for your Restaurant at Home. Discover with us the potential of IoT and its underlying concepts for realizing new and innovative IoT-based services.**
 
-![](https://github.com/sedioben/IoTproject/blob/master/ComeNEatBild.png)
+![](https://github.com/sedioben/IoTproject/blob/master/ComeNEatLogo.png)
 # Procedure
 
 We worked with the [Living Lab Method](https://github.com/sedioben/IoTproject/wiki/Living-Lab-Method) consists of four phases:
