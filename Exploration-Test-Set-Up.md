@@ -12,7 +12,7 @@ We have decided to explore the following three scene setups:
 
 Based on the user's personal profile, the user receives meal suggestions on their smartphone or smartwatch. Thereafter the user decides for a meal that he or she would like to eat when arriving at home.
 
-_Order_          |  _Conirmation_
+_Order_          |  _Confirmation_
 :-------------------------:|:-------------------------:
 ![](https://github.com/sedioben/IoTproject/blob/master/MealOrder.jpg)  |  ![](https://github.com/sedioben/IoTproject/blob/master/MealOrder2.jpg)
 
