@@ -1,6 +1,6 @@
-In the Ideation section, we thought about which specific scenes are crucial to point out our solution idea and the regarding IoT concepts for our lab environment. Since we identified up to several process steps in the **Come'N'Eat** Service for our user and deliverer, we decided to set up three scenes to show the first prototype.
+In the Ideation section, we thought about which specific scenes are crucial to point out our solution idea and the IoT concepts for our lab environment. Since we identified up to nine process steps in the **Come'N'Eat** Service for our user and deliverer, we decided to set up three scenes to show the first prototype in a mock up.
 
-Therefore we have decided to explore the following three scene setups:
+We have decided to explore the following three scene setups:
 
 1.  Choose the Meal: _Using the app to choose a meal and start an order._
 2.  Enter the home: _As deliverer entering the receiver home via Smart lock and NFC authentication._
