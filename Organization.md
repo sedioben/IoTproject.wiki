@@ -4,7 +4,7 @@ The team consists of the following four members with the corresponding responsib
 
 ![](https://github.com/sedioben/IoTproject/blob/master/TeamOrga.png)
 
-## Tools and Equipments
+## Tools and Equipment
 The following tools and equipment were used for the individual components of the assignment:
 
 * **[Document](https://github.com/sedioben/IoTproject/wiki) <br>**
