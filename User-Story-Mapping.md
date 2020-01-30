@@ -1,4 +1,4 @@
-User story mapping is a simple, collaborative exercise that helps you **define your user’s journey** with your product, where any gaps exist, and what it could be. In other words, it’s a way to **move out of feature prioritization** and keeps the **user’s needs** and actual use cases **upfront**. <br>
+User story mapping is a simple, collaborative exercise that helps you **define your user’s journey** with your product, where any gaps exist, and what it could be. In other words, it’s a way to **move out of feature prioritization** and keeps the **user’s needs** and actual use cases **upfront**. [1] <br>
 
 ![](https://github.com/sedioben/IoTproject/blob/master/UserStoryMapping1.png)
 ![](https://github.com/sedioben/IoTproject/blob/master/UserStoryMapping2.png)
@@ -7,7 +7,7 @@ User story mapping is a simple, collaborative exercise that helps you **define y
 
 ## Minimum Viable Product
 
-A minimum viable product (MVP) is a **development technique** in which a **new product is developed with sufficient features** to satisfy early adopters. The final, complete set of features is only designed and developed after considering feedback from the product's initial users. Our MVP as part of Come'N'Eat follows the idea of a set of features that enables the core processes fulfilling the value proposition and EPICs to provide just-in-time meal delivery to the customer:
+A minimum viable product (MVP) is a **development technique** in which a **new product is developed with sufficient features** to satisfy early adopters. The final, complete set of features is only designed and developed after considering feedback from the product's initial users. Our MVP as part of Come'N'Eat follows the idea of a set of features that enables the core processes fulfilling the value proposition and EPICs to provide just-in-time meal delivery to the customer: [2]
 
 ![](https://github.com/sedioben/IoTproject/blob/master/UserStoryMapping1.png)
 
@@ -25,3 +25,9 @@ The basic requirement of Meal Delivery is to enable the deliverer entering the h
 
 **5. Meal Placement** <br>
 The basic requirement of Meal Placement is to guide the user in a department for placing a meal in a defined place.
+
+***
+
+Source: <br>
+[1] https://t2informatik.de/wissen-kompakt/user-story-mapping/ <br>
+[2] https://wirtschaftslexikon.gabler.de/definition/minimum-viable-product-mvp-119157
