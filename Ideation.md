@@ -1,9 +1,9 @@
 ## Context Analysis
-It's 2020 and the IoT Hackathon at the Hermann Hollerith Zentrum looks into an utopian future that offers the chance to **eliminate media breaks in the era of Internet of Things**. In a world of **growing food delivery services**, many manual steps are still required to order food and enjoy it on the sofa at home. 
+It's 2020 and the IoT Hackathon at the Hermann Hollerith Zentrum looks into a utopian future that offers the chance to **eliminate media breaks in the era of Internet of Things**. In a world of **growing food delivery services**, many manual steps are still required to order food and enjoy it on the sofa at home. 
 
 ### As-Is Analysis 
 
-The current process for ordering food via a delivery serivce is described below:
+The current process for ordering food via a delivery service is described below:
 
 ![](https://github.com/sedioben/IoTproject/blob/master/AsIs.png)
 
@@ -21,7 +21,7 @@ In the following, our Living Lab Process, we assessed the **current situation** 
 
     You are a busy person and wish you did not have to worry about your dinner. You prefer to eat right after you come 
     home from work. But what do you want to eat? Home Table Delivery will make suggestions and analyze your fitness data, 
-    calendar and geolocation. Based on your behavior, Alexa's suggested meal will be on the table when you get home!
+    calendar, and geolocation. Based on your behavior, Alexa's suggested meal will be on the table when you get home!
 
 * **Idea 3: Food ordering by voice**
 
@@ -30,9 +30,9 @@ In the following, our Living Lab Process, we assessed the **current situation** 
 
 * **Idea 4: Pre-ordered breakfast**
 
-    Preparing breakfast always takes a long time. Especially in the morning you are usually pressed for time and therefore 
-    it would be a relief if the breakfast rolls could be pre-ordered the evening before via language assistants. The rolls 
-    are then on your doorstep the next morning.
+    Preparing breakfast always takes a long time. Especially in the morning, you are usually pressed for time and 
+   therefore it would be a relief if the breakfast rolls could be pre-ordered the evening before via language assistants. 
+   The rolls are then on your doorstep the next morning.
 
 * **Idea 5: Automatic reordering of food**
 
