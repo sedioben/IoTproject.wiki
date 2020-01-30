@@ -11,12 +11,18 @@ The mock-up includes Alexa with the target to provide a virtual assistant, that 
 Alexa Skill Blueprints is a service for individual use as well as sharing with persons on an individual level. Still it provides a fast and semi-complex development of skills for the use of rapid prototyping. For skill development in a business use [Alexa Skill Kit](https://developer.amazon.com/de-DE/alexa/alexa-skills-kit) can be utilized.
 
 **The interaction is enabled in three parts:**
-1) Where are things...?
-2) How can I...?
-3) Contact Information
-  
+* Where are things...?
+
 ![](https://github.com/sedioben/IoTproject/blob/master/AlexaBlue.jpeg)
 
-**Introduction after skill activation as well as communication when closing a skill can be defined**
+* How can I...?
+
 ![](https://github.com/sedioben/IoTproject/blob/master/AlexaBlue2.jpeg)
+
+* Contact Information
+  
+
+
+**Introduction after skill activation as well as communication when closing a skill can be defined**
+
 
