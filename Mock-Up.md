@@ -1,6 +1,6 @@
 ## Come'N'Eat App
 
-![](https://github.com/sedioben/IoTproject/blob/master/Mockup.jpeg)
+![](https://github.com/sedioben/IoTproject/blob/master/ComeNEatMockup.jpeg)
 
 Walk through the screens: 
 
@@ -15,7 +15,7 @@ Walk through the screens:
 - **Confirmation Screen:** Once the order is done and the customer selected a meal, the order will be confirmed with this screen. Here the user can choose between location auto detect or set up a manual time when the food should be delivered.
 
 ## Come'N'Eat Smartwatch App
-![](https://github.com/sedioben/IoTproject/blob/master/Mockup_Watch.jpeg)
+![](https://github.com/sedioben/IoTproject/blob/master/ComeNEatMockupWatch.jpeg)
 
 Walk through the screens:
 
@@ -25,7 +25,7 @@ Walk through the screens:
 
 ## Come'N'Eat App For Delivery Service
 
-![](https://github.com/sedioben/IoTproject/blob/master/Mockup_Lieferant.jpeg)
+![](https://github.com/sedioben/IoTproject/blob/master/ComeNEatMockupLieferant.jpeg)
 
 Walk through the screens:
 
