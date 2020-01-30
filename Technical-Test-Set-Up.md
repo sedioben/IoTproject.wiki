@@ -4,6 +4,8 @@ The Exploration Test Setup describes three major scene setups to show analyze a 
 
 ## Enter the Home 
 
+![](https://github.com/sedioben/IoTproject/blob/master/NFC_Autorization.jpg)
+
 ## Get Information by Alexa
 The mock-up includes Alexa with the target to provide a virtual assistant, that interacts with the deliverer. [Alexa Skill Blueprints](https://blueprints.amazon.de/) provides themes for the individual user with dialogs in a defined scene. Based on the intent "Alexa, ich bin der Lieferdienst" a set of voice requests are activated to perform the service of the food deliverer. 
 
