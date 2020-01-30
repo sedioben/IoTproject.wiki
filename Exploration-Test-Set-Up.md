@@ -6,8 +6,6 @@ We have decided to explore the following three scene setups:
 2.  Enter the home: _As deliverer entering the receiver home via Smart lock and NFC authentication._
 3.  Get Information by Alexa: _As deliverer getting information on where to place the food._
 
-***
-
 ## Choose Your Meal
 
 Based on the user's personal profile, the user receives meal suggestions on their smartphone or smartwatch. Thereafter the user decides for a meal that he or she would like to eat when arriving at home.
