@@ -1,6 +1,6 @@
 ## **Wiki**
 
-[Introduction](https://github.com/sedioben/IoTproject/wiki/Introduction)<br>
+[Introduction](https://github.com/sedioben/IoTproject/wiki)<br>
 [Organization](https://github.com/sedioben/IoTproject/wiki/Organization)<br>
 [Living Lab Method](https://github.com/sedioben/IoTproject/wiki/Living-Lab-Method)<br>
 [IoT Design Principles](https://github.com/sedioben/IoTproject/wiki/IoT-Design-Principles)<br>
