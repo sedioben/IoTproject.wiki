@@ -20,7 +20,7 @@ The following tools and equipment were used for the individual components of the
   * Smartphone | Gimbal | Adobe Premiere | Simpleshow.com
 
 * **[Presentation](https://github.com/sedioben/IoTproject/blob/master/Pr%C3%A4sentation%20ComeNEat.pdf)** <br>
-  * Microsoft Office (Powerpoint)|Proto.io
+  * Microsoft Office (Powerpoint)| Proto.io
 
 * **Collaboration and Organisation <br>**
   * Slack | Google Drive | GitHub
