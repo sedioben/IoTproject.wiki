@@ -52,3 +52,8 @@ On a very abstract level, the logic of business models in the Internet of Things
 It states that the value of an IoT solution on the manufacturer's side consists of the **combination of a classic product** that has **not been linked to the Internet in the past** and which is **refined with IT**. This value unfolds on the customer side as the **benefit of the physical product and the associated digital services**. The formula was applied to Come'N'Eat as mentioned below:
 
 ![](https://github.com/sedioben/IoTproject/blob/master/FleischFormelCase.png)
+
+***
+
+Sources:
+[1] Decker, C.: Lecturer Slides: Chapter 06 - IoT BusinessModels (2019)
