@@ -8,6 +8,8 @@ The Exploration Test Setup describes three major scene setups to show analyze a 
 ## Get Information by Alexa
 The mock-up includes Alexa with the target to provide a virtual assistant, that interacts with the deliverer. [Alexa Skill Blueprints](https://blueprints.amazon.de/) provides themes for the individual use with dialogs in a defined scene. Based on the intent "Alexa, ich bin der Lieferdienst" a set of voice requests are activated to perform the service of the food deliverer. 
 
+Alexa Skill Blueprints is a service for individual use as well as sharing with persons on an individual level. Still it provides a fast and semi-complex development of skills for the use of rapid prototyping. For skill development in a business use [Alexa Skill Kit](https://developer.amazon.com/de-DE/alexa/alexa-skills-kit) can be utilized.
+
 **The interaction is enabled in three parts:**
 1) Where are things...?
 2) How can I...?
