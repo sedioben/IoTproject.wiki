@@ -1,7 +1,8 @@
 **User Story Mapping**
 
 User story mapping is a simple, collaborative exercise that helps you define your user’s journey with your product, where any gaps exist, and what it could be. In other words, it’s a way to move out of feature prioritization and keeps user’s needs and actual use cases upfront. 
-[@Sedi - Bild von kompletter USM]
+![](https://github.com/sedioben/IoTproject/blob/master/UserStoryMapping1.png)
+![](https://github.com/sedioben/IoTproject/blob/master/UserStoryMapping2.png)
 ***
 
 
