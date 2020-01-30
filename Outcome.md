@@ -1,27 +1,30 @@
 By using IoT technology to automatically suggest meals to our customers and to implement an automatic authentication method for the food deliverer, we expect the following improvement potential for Come'N'Eat, its customers and the food deliverer.
 
-1. Identification of potential for improvement in time arrangement:
+**1. Identification of potential for improvement in time arrangement:**
 
-Through Come'N'Eat the customer doesn't have to waste a thought on what he or she is going to cook in the evening after work. The app takes that sorrow and allows the customer to have more quality time with family and friends or other stuff which are important to our client. 
-Come'N'Eat takes care of the meals of our customer, so that one doesn't have to do following tasks: 
- * Select the meal
- * Shop the groceries
- * Cook the meal
- * Cleaning the kitchen afterwards
+  Through Come'N'Eat the customer doesn't have to waste a thought on what he or she is going to cook in the 
+  evening after work. The app takes that sorrow and allows the customer to have more quality time with family 
+  and friends or other stuff which are important to our client. 
+  Come'N'Eat takes care of the meals of our customer, so that one doesn't have to do following tasks: 
+    * Select the meal
+    * Shop the groceries
+    * Cook the meal
+    * Cleaning the kitchen afterwards
 
 
-2. Increase in quality of food and nutrition:
+**2. Increase in quality of food and nutrition:**
 
-After our customers ate their meal, they'll have the opportunity to rate the meal they just had.
-With this review a ranking is created. The rating will be divided in reviewing the meal and reviewing the food deliverer. Through analysis of the rankings and results we are able to answer the following questions: 
+   After our customers ate their meal, they'll have the opportunity to rate the meal they just had.
+   With this review a ranking is created. The rating will be divided in reviewing the meal and reviewing the 
+   food deliverer. Through analysis of the rankings and results we are able to answer the following questions: 
 
-* Which food is the most popular and highest rated food.
-* Which food is often bought but poorly rated. This could be an indication that it is a popular food, but the recipe should be revised.
-* Which food is rarely bought and is poorly rated. This food could be taken off the menu, for example.
+   * Which food is the most popular and highest rated food.
+   * Which food is often bought but poorly rated. This could be an indication that it is a popular food, but the recipe should be revised.
+   * Which food is rarely bought and is poorly rated. This food could be taken off the menu, for example.
 
-With these answers we would be able to increase the food quality provided to the customer. 
+   With these answers we would be able to increase the food quality provided to the customer. 
  
-3. Better order fulfillment for food delivery service: 
+**3. Better order fulfillment for food delivery service:**
 
 Because the deliverer gets automatic access to the home of the customer (only after successful authentication of course) he is able to fulfill all his tasks without the client. 
 The deliverer can process all his tasks and doesn't have to wait for the customer. 
