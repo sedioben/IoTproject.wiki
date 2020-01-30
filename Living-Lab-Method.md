@@ -9,28 +9,26 @@ The Living Lab Method consists of the following phases:
 
 ## **1. Co-Creation**
 
-The first phase consists of three sub-phases of **analysis** (problems, needs, and market analysis), **ideation** and **co-design** with users and other stakeholders. Tools to be used in this stage are **brainstorming sessions, focus groups** or **interviews and questionnaires**. Other instruments can be used to get a more detailed view e.g. Personas, Canvas Methods, etc.). After filtering and **ranking** the ideas, an innovative and highly promising **idea** will be **selected**.
+The first phase consists of three sub-phases of **analysis** (problems, needs, and market analysis), **ideation** and **co-design** with users and other stakeholders. Tools to be used in this stage are **brainstorming sessions, focus groups** or **interviews and questionnaires**. Other instruments can be used to get a more detailed view e.g. Personas, Canvas Methods, etc.). After filtering and **ranking** the ideas, an innovative and highly promising **idea** will be **selected**. [1]
 
 ## **2. Exploration**
 
-In the exploration phase, the main goal is to get an **overview of the current habits** and **practices of the target users**. Then the mission is to move from an idea towards a concept or **prototype of the solution**. After identifying the problem, the solution will be fitted with the problem as well as possible. In other words, this task would be labeled as the **'problem-solution fit'**. 
+In the exploration phase, the main goal is to get an **overview of the current habits** and **practices of the target users**. Then the mission is to move from an idea towards a concept or **prototype of the solution**. After identifying the problem, the solution will be fitted with the problem as well as possible. In other words, this task would be labeled as the **'problem-solution fit'**. [1]
 
 The main tool used in the exploration phase is prototyping. The prototypes can be used to simulate the products and services of an idea in order to better explain them to team members or stakeholders.
 
 ## **3. Experimentation**
 
-After building the prototype, the experimentation phase puts it to **extensive testing**. The goal is to test the solution in situations that are as **'real life'** as possible. The testing can be done over a short or long term with a few or a large number of users. At the end of this phase following decision has to be made: 
+After building the prototype, the experimentation phase puts it to **extensive testing**. The goal is to test the solution in situations that are as **'real life'** as possible. The testing can be done over a short or long term with a few or a large number of users. At the end of this phase following decision has to be made [2]: 
 
 Either heading back to the exploration stage and iterate the solution or is the solution ready to continue with the evaluation stage? 
 
 ## **4. Evaluation**
 
-The evaluation phase is the most critical step in the whole living lab process because it has to **identify the solutions' ability to permeate across users and their environments**. The evaluation of a process can be considered from different viewpoints. For example one of those viewpoints is on understanding the potential market for this solution and whether it has the capacity of generating revenue. All in all the conclusions made in this phase can help to **uncover improvements** and **opportunities** in order to **optimize to the solution**.
+The evaluation phase is the most critical step in the whole living lab process because it has to **identify the solutions' ability to permeate across users and their environments**. The evaluation of a process can be considered from different viewpoints. For example one of those viewpoints is on understanding the potential market for this solution and whether it has the capacity of generating revenue. All in all the conclusions made in this phase can help to **uncover improvements** and **opportunities** in order to **optimize to the solution**. [1]
 
 ***
 
-Source: 
-[1] [ausmt](https://www.ausmt.org/index.php/AUSMT/article/view/134/117),
-[2] [Wikipedia](https://en.wikipedia.org/wiki/Living_lab),
-[3] [U4IoT](https://u4iot.eu/pdf/U4IoT_LivingLabMethodology_Handbook.pdf),
-[4] [Lecture Slides](https://kfrusrv2.reutlingen-university.de/moodle/login/index.php)
+Source: <br> 
+[1] https://www.ausmt.org/index.php/AUSMT/article/view/134/117
+[2] https://u4iot.eu/pdf/U4IoT_LivingLabMethodology_Handbook.pdf
