@@ -34,4 +34,3 @@ After showing the service of Come'N'Eat to 10 participants in our Smart Living L
 * Analyzing conversation without successful outcome by means of dead ends. 
 
 Even though the living lab test run by deliverers has been 100 percent successful, within the tests, a few occurrences took place, where Alexa did not fully understand the request. In that case, she offered alternative requests, that lead to the successful placement of meals. 
-
