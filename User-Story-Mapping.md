@@ -1,4 +1,4 @@
-User story mapping is a simple, collaborative exercise that helps you **define your user’s journey** with your product, where any gaps exist, and what it could be. In other words, it’s a way to **move out of feature prioritization** and keeps the **user’s needs** and actual use cases **upfront**. [1] <br><br>
+User story mapping is a simple, collaborative exercise that helps you **define your user's journey** with your product, where any gaps exist, and what it could be. In other words, it's a way to **move out of feature prioritization** and keeps the ** user's needs** and actual use cases **upfront**. [1] <br><br>
 
 ![](https://github.com/sedioben/IoTproject/blob/master/UserStoryMapping1.png)
 ![](https://github.com/sedioben/IoTproject/blob/master/UserStoryMapping2.png)
@@ -14,7 +14,7 @@ Our MVP as part of Come'N'Eat follows the idea of a set of features that enables
 ![](https://github.com/sedioben/IoTproject/blob/master/UserStoryMapping1.png)
 
 **1. Meal Recommendation** <br>
-The basic requirements of meal suggestions are to provide a user with the information, what meals can be delivered to him and give him the choice to decide or dismiss a meal. 
+The basic requirements of meal suggestions are to provide a user with the information, what meals can be delivered to him and give him a choice to decide or dismiss a meal. 
 
 **2. Meal Selection** <br>
 The basic requirement of Meal Selection is to provide scheduling of meal delivery as well as the auto-detection when a user is leaving his work to home for just-in-time delivery.
