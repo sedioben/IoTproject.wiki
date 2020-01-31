@@ -7,7 +7,7 @@ More specifically, the project involves the demonstration of the ** "Replicator"
 
 ![](https://s.yimg.com/uu/api/res/1.2/PSO1.6auboQ4i8H16n2l0w--~B/aD03MjE7dz0xMjc3O3NtPTE7YXBwaWQ9eXRhY2h5b24-/http://media.zenfs.com/en_US/News/SPACE.com/NASAs_Star_Trek_Replicator_Challenge-b2057dc872447ab98a71b779b9b9a9ec)
 
-## Come'  N'Eat
+## Come'N'Eat
 
 Imagine you are Marco, a tech-savvy manager, who is working day long. Food is vital for him, but even more severe is his need for healthy, fresh food. Once he saw Star Trek in his childhood, he is obsessed with the idea of having a food replicator. What if IoT realizes his dream? 
 
