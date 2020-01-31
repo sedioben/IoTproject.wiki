@@ -1,15 +1,15 @@
 # Welcome to our IoT project @ HHZ 
-## Bringing the restaurant to the customer´s home
+## Bringing the restaurant to the customer's home
 
-We are four students at the "Herman Hollerith Zentrum" (HHZ) in Böblingen and will be graduating with a master’s degree in Digital Business Management in 2020. As part of the course **“Internet of Things”** we got the task for an experimental research of new IoT living environments and the **application of IoT development methods** with a special emphasis on the **Living Lab Process**. 
+We are four students at the "Herman Hollerith Zentrum" (HHZ) in Böblingen and will be graduating with a master's degree in Digital Business Management in 2020. As part of the course ** "Internet of Things"**, we got the task for an experimental research of new IoT living environments and the **application of IoT development methods** with a special emphasis on the **Living Lab Process**. 
 
-More specifically, the project involves the demonstration of the **"Replicator" as an IoT application** ("The Restaurant at Home"), in which the daily routine is massively supported by the embedding of Smart Object Computers. The "Replicator" provides food and dishes on demand (using food cards or voice recognition) without perceiving the preparation but only the result:
+More specifically, the project involves the demonstration of the ** "Replicator" as an IoT application** ("The Restaurant at Home"), in which the embedding of Smart Object Computers massively supports the daily routine. The "Replicator" provides food and dishes on demand (using food cards or voice recognition) without perceiving the preparation but only the result:
 
 ![](https://s.yimg.com/uu/api/res/1.2/PSO1.6auboQ4i8H16n2l0w--~B/aD03MjE7dz0xMjc3O3NtPTE7YXBwaWQ9eXRhY2h5b24-/http://media.zenfs.com/en_US/News/SPACE.com/NASAs_Star_Trek_Replicator_Challenge-b2057dc872447ab98a71b779b9b9a9ec)
 
-## Come'N'Eat
+## Come'  N'Eat
 
-Imagine you are Marco, a tech-savvy manager, who is working day long. Food is important for him, but even more severe is his need for healthy, fresh food. Once he saw Star Trek in his childhood, he is obsessed with the idea of having a food replicator. What if IoT realizes his dream? 
+Imagine you are Marco, a tech-savvy manager, who is working day long. Food is vital for him, but even more severe is his need for healthy, fresh food. Once he saw Star Trek in his childhood, he is obsessed with the idea of having a food replicator. What if IoT realizes his dream? 
 
 ![](https://github.com/sedioben/IoTproject/blob/master/ComeNEatLogo.png)
 
