@@ -2,6 +2,8 @@ The Exploration Test Setup describes three major scene setups to show analyze a 
 
 ## Choose Your Meal
 
+![](https://github.com/sedioben/IoTproject/blob/master/Choose_your_meal.jpg)
+
 ## Enter the Home 
 
 ![](https://github.com/sedioben/IoTproject/blob/master/NFC_Autorization.jpg)
