@@ -1,11 +1,11 @@
 The [Exploration Test Set-Up](https://github.com/sedioben/IoTproject/wiki/Exploration-Test-Set-Up) describes three major scene setups to show analyze a first mock-up. In the following, the technical set-up will be outlined.  
 
-## Choose Your Meal <br>
-
+## Choose Your Meal 
+<br>
 ![](https://github.com/sedioben/IoTproject/blob/master/Choose_your_meal.jpg)
 
-## Enter the Home <br>
-
+## Enter the Home 
+<br>
 ![](https://github.com/sedioben/IoTproject/blob/master/NFC_Autorization.jpg)
 
 ## Get Information by Alexa
