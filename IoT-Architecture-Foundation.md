@@ -19,7 +19,7 @@ The physical part of a solution delivers the first direct and physical benefit t
  
 ![](https://github.com/sedioben/IoTproject/blob/master/IOTArchitecture1.png)
 
-In our Living Lab Process, we are applying our IoT development under the architecture method of Fleisch et al. (2015), which can be seen in [IoT Architecture](https://github.com/sedioben/IoTproject/wiki/Architecture). [1]
+In our Living Lab Process, we are applying our IoT development under the architecture method of Fleisch et al. (2015), which can be seen in [IoT Architecture](https://github.com/sedioben/IoTproject/wiki/Architecture).
 
 ***
 
