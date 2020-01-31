@@ -26,20 +26,19 @@ In the following, our Living Lab Process, we assessed the **current situation** 
     directly from Alexa from the corresponding / desired supplier (classic delivery service controlled by Alexa)
 
 * **Idea 4: Pre-ordered breakfast** <br>
-    Preparing breakfast always takes a long time. Especially in the morning, you are usually pressed for time and 
-   therefore it would be a relief if the breakfast rolls could be pre-ordered the evening before via language assistants. 
+    Preparing breakfast always takes a long time. Especially in the morning, you are usually pressed for time. Therefore it would be a relief if the breakfast rolls could be pre-ordered the evening before via language assistants. 
    The rolls are then on your doorstep the next morning.
 
 * **Idea 5: Automatic reordering of food** <br>
-    A supermarket automatically fills up your fridge with food. On the basis of your calendar and your normal consumption, 
+    A supermarket automatically fills up your fridge with food. Based on your calendar and your regular consumption, 
     a forecast is made of how much you will need in the coming weeks and it is delivered to your fridge.
 
 ## Idea Ranking 
-In the following, we wanted do have a **brief feedback**, what idea is most feasible to consumers. Therefore, we started a **ranking on sli.do**, which ideas are most relevant to consumers. Ideas were ranked by potential consumers in our social environment.
+In the following, we wanted do have a **brief feedback**, what idea is most feasible to consumers. Therefore, we started a **ranking on sli.do**, which ideas are most relevant to consumers. Potential consumers ranked ideas in our social environment.
 
 ![](https://github.com/sedioben/IoTproject/blob/master/SlidoSelection1.png)
 
-**As an outcome, the idea 2 has been ranked as most relevant to our customers.**
+**As an outcome, the idea two has been ranked as most relevant to our customers.**
 
 ## Idea for Living Lab 
 
