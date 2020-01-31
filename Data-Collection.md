@@ -1,4 +1,4 @@
-As part of the [Experimentation Phase](https://github.com/sedioben/IoTproject/wiki/Experimentation), extensive testing provides a foundation for **validating the hypotheses** of the living lab process. The test setup is designed to **capture information for each hypothesis** and is outlined subsequently. 
+As part of the [Experimentation Phase](https://github.com/sedioben/IoTproject/wiki/Experimentation), extensive testing provides a foundation for **validating the hypotheses** of the living lab process. The test setup is designed to **capture information for each hypothesis** and is subsequently outlined. 
 
 ## **Hypothesis 1** <br>
 _Use of IoT devices in the incumbent delivery service enables end-to-end delivery experience with replicator effect_
@@ -22,11 +22,10 @@ _Use of IoT devices in the incumbent delivery service enables end-to-end deliver
 _Voice Assistant coordinates deliverer for meal placement and leaving the flat_
 
 **Number of successful meal placement by test deliverer**
-* In virtual assistant interaction 5 participants test to receive guidance to access a flat, find information about where to place a meal and leaving the flat by closing it afterward. 
+* In virtual assistant interaction 5 participants test to receive guidance to access a flat, find information about where to place a meal and to leave the flat by closing it afterward. 
 
 **NPS of test deliverer**
   * The survey assesses the experience of participants delivering the food. The NPS question asked, "How likely do you perceive the Come'N'Eat delivery service to enable food delivery to the customer's table?"
 
 **Qualitative Evaluation of Dialogues** 
 * Analyzing conversation without successful outcome by means of dead ends 
-
