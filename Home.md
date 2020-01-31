@@ -9,11 +9,11 @@ More specifically, the project involves the demonstration of the **"Replicator" 
 
 ## Come'N'Eat
 
-Imagine you are Marco, a tech-savy manager, who is working day long. Food is important for him, but even more severe is his need for healthy, fresh food. Once he saw Star Trek in his childhood, he is obsessed with the idea of having a food replicator. What if IoT realizes his dream? 
-
-**We welcome you to our Smart Living Lab for your Restaurant at Home. Discover with us the potential of IoT and its underlying concepts for realizing new and innovative IoT-based services.**
+Imagine you are Marco, a tech-savvy manager, who is working day long. Food is important for him, but even more severe is his need for healthy, fresh food. Once he saw Star Trek in his childhood, he is obsessed with the idea of having a food replicator. What if IoT realizes his dream? 
 
 ![](https://github.com/sedioben/IoTproject/blob/master/ComeNEatLogo.png)
+
+**We welcome you to our Smart Living Lab for your Restaurant at Home. Discover with us the potential of IoT and its underlying concepts for realizing new and innovative IoT-based services.**
 
 # Procedure
 
@@ -23,4 +23,4 @@ We worked with the [Living Lab Method](https://github.com/sedioben/IoTproject/wi
 1. **[Experimentation](https://github.com/sedioben/IoTproject/wiki/Experimentation)**
 1. **[Evaluation](https://github.com/sedioben/IoTproject/wiki/Evaluation)**
 
-Overall, we run **one iteration** as specified in the assignment. In the iteration we show the **architecture** of our mock up and explain the **communication behavior**. Finally, we produce an explanation **video** with focus on the Exploration phase as well as create a short **presentation** of the project.  
+Overall, we run **one iteration** as specified in the assignment. In the iteration, we show the **architecture** of our mockup and explain the **communication behavior**. Finally, we produce an explanation **video** with a focus on the Exploration phase as well as create a short **presentation** of the project.  
