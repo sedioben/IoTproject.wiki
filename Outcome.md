@@ -23,7 +23,7 @@ By using IoT technology to suggest meals to our customers automatically and to i
  
 **3. Better order fulfillment for food delivery service:**
 
-Because the deliverer gets automatic access to the home of the customer (only after successful authentication) he is able to fulfill all his tasks without the client. 
+Because the deliverer gets automatic access to the home of the customer (only after successful authentication), he can fulfill all his tasks without the client. 
 The deliverer can process all his tasks and doesn't have to wait for the customer. 
 Situations like waiting for the customer to get the money out and pay the food or the customer to open the door/ come to the door and get the food are going to belong to the past with our NFC authentication solution.
 
@@ -40,6 +40,5 @@ In the Ideation phase, we have designed the deliverer's entry into the house in 
 
 **3. Smart lock needs an additional bridge**
 
-In order for a Smart Lock to be opened by a mobile phone, it is connected via Bluetooth. For our scenario, especially for the authentication of the supplier, the Smart Lock must be opened securely via the Internet. In the period of the exploration phase, it became apparent that the Nuki Standard Lock is not sufficient, as it only offers an ad-hoc connection via Bluetooth. For this reason, the Nuki Bridge has to be purchased to ensure a smooth authentication of the supplier. For more information on how to set it up, click [here](ttps://nuki.io/de/blog/smart-home-de/so-wirds-gemacht-nuki-mit-alexa-verbinden/). 
-
+For a Smart Lock to be opened by a mobile phone, it is connected via Bluetooth. For our scenario, especially for the authentication of the supplier, the Smart Lock must be opened securely via the Internet. In the period of the exploration phase, it became apparent that the Nuki Standard Lock is not sufficient, as it only offers an ad-hoc connection via Bluetooth. For this reason, the Nuki Bridge has to be purchased to ensure a smooth authentication of the deliverer. For more information on how to set it up, click [here](ttps://nuki.io/de/blog/smart-home-de/so-wirds-gemacht-nuki-mit-alexa-verbinden/). 
 
