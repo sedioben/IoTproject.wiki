@@ -15,6 +15,8 @@ An important note is that levels 1 to 5 cannot be created independently. Therefo
 
 ## Network Organisation and Structure
 
+![](https://github.com/sedioben/IoTproject/blob/master/Network_Organization.jpg)
+
 In our IoT set up we have the following network organizations and structures: 
 * The Smartphone and the Smartwatch are connected via Bluetooth in a star topology.
 * The Smartphone and the Internet are connected through cellular which is also organized in a star topology
