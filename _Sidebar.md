@@ -5,7 +5,7 @@
 
 ## **Internet of Things**
 [Living Lab Method](https://github.com/sedioben/IoTproject/wiki/Living-Lab-Method)<br>
-[IoT Architecture Foundation](https://github.com/sedioben/IoTproject/wiki/IoT-Architecture)<br>
+[IoT Architecture Foundation](https://github.com/sedioben/IoTproject/wiki/IoT-Architecture-Foundation)<br>
 [IoT Design Principles](https://github.com/sedioben/IoTproject/wiki/IoT-Design-Principles)<br>
 
 
