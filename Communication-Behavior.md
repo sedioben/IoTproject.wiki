@@ -55,10 +55,10 @@ When looking at the data transport we see that we have the following kinds of tr
   * The communication between the Nuki bridge and the internet  
 
 ## Network Organisation and Structure
+In our IoT set up we have the following network organizations and structures: 
 
 ![](https://github.com/sedioben/IoTproject/blob/master/Network_Organization.jpg)
 
-In our IoT set up we have the following network organizations and structures: 
 * The Smartphone and the Smartwatch are connected via Bluetooth in a star topology.
 * The Smartphone and the Internet are connected through cellular which is also organized in a star topology
 * The Internet any our backend service are connected through Wide Area Network / LAN which is also organized in a star topology
