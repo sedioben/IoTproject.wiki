@@ -5,7 +5,7 @@ On the right side, the Value Proposition Canvas describes a specific customer se
 
 ![](http://www2.hec.unil.ch/wpmu/ypigneur/wp-content/uploads/sites/15/2012/12/8261213902_ab9505e7f8_z.jpg)
 
-## Come'  N'Eat:
+## Come'N'Eat:
 
 With the input of our [Product Vision Board](https://github.com/sedioben/IoTproject/wiki/Product-Vision-Board) including our **vision, target groups, needs, product and value** and the definition of our [Persona](https://github.com/sedioben/IoTproject/wiki/Personas) "Marco", we tried to get a deeper understanding of the customer groups by using the Value Proposition Canvas.
 
