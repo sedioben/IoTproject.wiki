@@ -4,7 +4,7 @@ In the Internet of Things, **digital business model patterns inevitably mix with
 The physical part of a solution delivers the first direct and physical benefit to the user.
 
 * **Level 2: Sensor/Actuators** <br>
-  Adds a minicomputer with sensors and actuators to the physical thing.
+  Adds a minicomputer with sensors and actuators to the real thing.
 
 * **Level 3: Connectivity** <br>
   It provides the lower levels, especially sensors and actuators, with access to the Internet and thus global access. 
