@@ -73,5 +73,5 @@ In our IoT set up, we have the following network organizations and structures:
 
 The only operation mode which is not 'infrastructure' is the operation mode between the Nuki door lock and the Nuki bridge. The operation mode is the ad hoc. 
 This is so because the devices connect with each other. E.g. the Nuki bridge can be connected to various Nuki locks and one lock can also be connected to the users phone and the Nuki bridge in parallel. The connection technology is bluetooth. 
-This picture shows the whole situation: 
-
+<br>This picture shows the whole situation: 
+![](https://github.com/sedioben/IoTproject/blob/master/Bridge_Lock_ad_hoc.jpg)
