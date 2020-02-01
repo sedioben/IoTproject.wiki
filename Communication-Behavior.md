@@ -64,11 +64,14 @@ In our IoT set up, we have the following network organizations and structures:
 * The Internet any our backend service are connected through Wide Area Network / LAN which is also organized in a star topology
 * The Internet and the food delivery are connected through Wide Area Network / LAN which is also organized in a star topology
 * The food delivery driver with the Internet are connected through cellular which is also organized in a star topology
-* Nuki lock with the Nuki bridge are organized in a Bluetooth ad hoc topology
+* Nuki lock with the Nuki bridge are organized in a Bluetooth mesh topology (ad hoc)
 * Nuki bridge with the router are connected through ethernet/wifi which is also organized in a star topology
 * Amazon Echo with the router are connected through ethernet which is organized in a star topology
 * The router with the Internet are connected through Wide Area Network / LAN which is organized in a star topology
 
 ## Operation Mode
 
-The only operation mode which is not 'infrastructure' is the operation mode between the Nuki door lock and the Nuki bridge. 
+The only operation mode which is not 'infrastructure' is the operation mode between the Nuki door lock and the Nuki bridge. The operation mode is the ad hoc. 
+This is so because the devices connect with each other. E.g. the Nuki bridge can be connected to various Nuki locks and one lock can also be connected to the users phone and the Nuki bridge in parallel. The connection technology is bluetooth. 
+This picture shows the whole situation: 
+
