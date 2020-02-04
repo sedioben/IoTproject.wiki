@@ -6,7 +6,7 @@ A fundamental principle of IoT solutions is to embed the technologies and associ
 The Come'N'Eat service follows the concept of the embedded service. It aims to significantly reduce media disruptions within the food delivery process by creating a seamless E2E IoT solution where the food deliverer provides the prepared meal to the customer's home and offers the customer a home dining experience. There are several embedded systems and smart objects involved in enabling our scenario. The central component is the backend service that provides the analysis of the personal profile (health data, fitness data, movement data, nutrition preferences) and the offering of the meal suggestion as well as the authentication for the deliverer's access to the customer's apartment. Connected are:
 
 * the smartphone with an application to the backend service
-* the NFC tag, authenticating access of the deliverer through the smartphone app, 
+* the NFC tag, authenticating access of the deliverer through the smartphone app
 * the smart lock that is connected through a bridge with the central component 
 * the Amazon Echo, coordinating the deliverer specific to the user preferences in the apartment
 
