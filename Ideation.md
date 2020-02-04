@@ -8,7 +8,7 @@ The current process for ordering food via a delivery service is described below:
 ![](https://github.com/sedioben/IoTproject/blob/master/AsIs.png)
 
 ## Idea Generation 
-In the following, our Living Lab Process, we assessed the **current situation** and went into **brainstorming** of how IoT can **solve our media breaks**, that we are surrounded with. 
+In the following, our Living Lab Process, we assessed the **current situation** and went into **brainstorming** of how IoT can **solve our media breaks**, that we are surrounded with. We have developed the following five ideas for the development of a digital service using IoT devices.
 
 
 * **Idea 1: Nutrition advice service** <br>
