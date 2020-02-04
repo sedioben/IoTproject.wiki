@@ -2,9 +2,12 @@ In the [Ideation](https://github.com/sedioben/IoTproject/wiki/Ideation) section,
 
 We have decided to explore the following three scene setups:
 
-1.  Choose the Meal: _Using the app to choose a meal and start an order._
-2.  Enter the home: _As deliverer entering the customer´s home via smart lock and NFC authentication._
-3.  Get Information by Alexa: _As deliverer getting information on where to place the food._
+1.  Choose the Meal: <br>
+    _Using the app to choose a meal and start an order._
+2.  Enter the home: <br>
+    _As deliverer entering the customer´s home via smart lock and NFC authentication._
+3.  Get Information by Alexa: <br>
+    _As deliverer getting information on where to place the food._
 
 ## Choose Your Meal
 
