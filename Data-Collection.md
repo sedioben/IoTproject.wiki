@@ -22,7 +22,7 @@ _Use of IoT devices in the incumbent delivery service enables end-to-end deliver
 _Voice Assistant coordinates deliverer for meal placement and leaving the flat_
 
 **Number of successful meal placement by test deliverer**
-* In virtual assistant interaction 5 participants test to receive guidance to access a flat, find information about where to place a meal and to leave the flat by closing it afterward. 
+* In virtual assistant interaction five participants test to receive guidance to access a flat, find information about where to place a meal and to leave the flat by closing it afterward. 
 
 **NPS of test deliverer**
   * The survey assesses the experience of participants delivering the food. The NPS question asked, "How likely do you perceive the Come'N'Eat delivery service to enable food delivery to the customer's table?"
