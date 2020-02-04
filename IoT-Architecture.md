@@ -1,6 +1,6 @@
 ## IoT Stacks (Fleisch)
 
-The following figure visualizes the digital and physical value-creation stages of the Internet of Things application based on the IoT stacks of Fleisch et al. (see chapter [IoT Architecture Foundation](https://github.com/sedioben/IoTproject/wiki/IoT-Architecture-Foundation) for the Come'N'Eat service: [1]
+The following figure visualizes the digital and physical value-creation stages of the Internet of Things application based on the IoT stacks of Fleisch et al. (chapter [IoT Architecture Foundation](https://github.com/sedioben/IoTproject/wiki/IoT-Architecture-Foundation)) for the Come'N'Eat service: [1]
 
 ![](https://github.com/sedioben/IoTproject/blob/master/IoTArchitecture.png)
 
