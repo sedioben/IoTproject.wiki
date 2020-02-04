@@ -13,21 +13,21 @@ _Use of IoT devices in the incumbent delivery service enables end-to-end deliver
 
 ![](https://github.com/sedioben/IoTproject/blob/master/NPSSurvey1.jpeg.jpg)
 
-After showing the service of Come'N'Eat to 10 participants in our Smart Living Lab, the total net promoter score was 9.0. The likeliness of fulfilling the food replicator value proposition with 9 Promoters and 1 Passive. 
+After showing the service of Come'N'Eat to ten participants in our Smart Living Lab, the total net promoter score was 9.0. The likeliness of fulfilling the food replicator value proposition with 9 Promoters and 1 Passive. 
 
 ## **Hypothesis 2** <br>
 _Voice Assistant coordinates deliverer for meal placement and leaving the flat_
 
 **Number of successful meal placement by test deliverer**
 
-Throughout the living lab process, 10 test runs took place, trying to make a meal placement in our test mock setup department. The interaction for meal placement was always successful. 
+Throughout the living lab process, ten test runs took place, trying to make a meal placement in our test mock setup department. The interaction for meal placement was always successful. 
 
 **NPS of Test Deliverer**
   * NPS Survey:
 
 ![](https://github.com/sedioben/IoTproject/blob/master/NPSSurvey2.jpeg.jpg)
 
-After showing the service of Come'N'Eat to 10 participants in our Smart Living Lab, the total net promoter score was 9.0. The likeliness of being able to deliver meals to the customer's tables has been rated with always a high likeliness.
+After showing the service of Come'N'Eat to ten participants in our Smart Living Lab, the total net promoter score was 9.0. The likeliness of being able to deliver meals to the customer's tables has been rated with always a high likeliness.
 
 
 **Qualitative Evaluation of Dialogues** 
