@@ -13,12 +13,12 @@ By using IoT technology to suggest meals to our customers automatically and to i
 
 **2. Increase in quality of food and nutrition:**
 
-   After our customers ate their meal, they'll have the opportunity to rate the meal they just had.
+   After our customers ate their meal, they will have the opportunity to rate the meal they just had.
    With this review, a ranking is created. The rating will be divided into reviewing the meal and reviewing the food deliverer. Through analysis of the rankings and results, we can answer the following questions: 
 
-   * Which food is the most popular and highest rated food.
-   * Which food is often bought but poorly rated. This could be an indication that it is a popular food, but the recipe should be revised.
-   * Which food is rarely bought and is poorly rated. This food could be taken off the menu, for example.
+   * Which food is the most popular and highest rated food?
+   * Which food is often bought but poorly rated? This could be an indication that it is a popular food, but the recipe should be revised.
+   * Which food is rarely bought and is poorly rated? This food could be taken off the menu, for example.
 
    With these answers, we would be able to increase the food quality provided to the customer. 
  
