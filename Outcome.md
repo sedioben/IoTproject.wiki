@@ -4,10 +4,10 @@ By using IoT technology to suggest meals to our customers automatically and to i
 
   Through Come'N'Eat the customer doesn't have to waste a thought on what he or she is going to cook in the evening after work. The app takes that sorrow and allows the customer to have more quality time with family and friends or other stuff, which is essential to our client. 
   Come'N'Eat takes care of the meals of our customer, so that one doesn't have to do the following tasks: 
-    * Select the meal
-    * Shop the groceries
-    * Cook the meal
-    * Cleaning the kitchen afterward
+    *Select the meal
+    *Shop the groceries
+    *Cook the meal
+    *Cleaning the kitchen afterward
 
 
 **2. Increase in quality of food and nutrition:**
