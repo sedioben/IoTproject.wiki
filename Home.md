@@ -1,7 +1,7 @@
 # Welcome to our IoT project @ HHZ 
 ## Bringing the restaurant to the customer's home
 
-We are four students at the "Herman Hollerith Zentrum" (HHZ) in Böblingen and will be graduating with a master's degree in Digital Business Management in 2020. As part of the course ** "Internet of Things"**, we got the task for an experimental research of new IoT living environments and the **application of IoT development methods** with a special emphasis on the **Living Lab Process**. 
+We are four students at the "Herman Hollerith Zentrum" (HHZ) in Böblingen and will be graduating with a master's degree in Digital Business Management in 2020. As part of the course **"Internet of Things"**, we got the task for experimental research of new IoT living environments and the **application of IoT development methods** with a special emphasis on the **Living Lab Process**. 
 
 More specifically, the project involves the demonstration of the ** "Replicator" as an IoT application** ("The Restaurant at Home"), in which the embedding of Smart Object Computers massively supports the daily routine. The "Replicator" provides food and dishes on demand (using food cards or voice recognition) without perceiving the preparation but only the result:
 
