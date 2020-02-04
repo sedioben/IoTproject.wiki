@@ -11,7 +11,7 @@ With the input of our [Product Vision Board](https://github.com/sedioben/IoTproj
 
 One the one hand, it helped us to identify the customer tasks that they try to solve for our scenario, the problems that they have to overcome to complete the tasks and the benefits that are demanded and desired by our customers. On the other hand, we got a closer look at the services that are relevant for our customer group, the offerings we can give them to solve their problems and the benefits that we are providing with our services. 
 
-The Value Proposition Canvas is designed for the scenario in which the customer decides to prepare his own dinner at home:
+The Value Proposition Canvas is designed for the scenario in which the customer decides to prepare his own dinner at home (excluding delivery service):
 
 ![](https://github.com/sedioben/IoTproject/blob/master/ValuePropositionMarco.png)
 
