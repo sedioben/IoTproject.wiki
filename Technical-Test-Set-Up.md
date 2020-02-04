@@ -29,5 +29,5 @@ Alexa Skill Blueprints is a service for individual use as well as sharing custom
 
 
 
-**Introduction after skill activation as well as communication when closing a skill can be defined**
+**Introduction after skill activation as well as communication when closing a skill can be defined.**
 
