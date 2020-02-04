@@ -36,7 +36,7 @@ With Come'N'Eat the following scaling effects can be achieved:
   resulting in more orders and transactions 
 
 ## High-Resolution Sensing 
-The impact of high-resolution Sensing leads to a **complete monitoring of all objects of a business process in real-time** if the inspection can be performed at any location and independently. [2]
+The impact of high-resolution sensing leads to a **complete monitoring of all objects of a business process in real-time** if the inspection can be performed at any location and independently. [2]
 
 In the case of Come'N'Eat, the following parts of the service can be monitored in real-time: 
 
