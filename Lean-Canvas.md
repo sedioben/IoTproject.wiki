@@ -3,7 +3,7 @@ The Lean Canvas is an **adaptation of the Business Model Canvas** by Alexander O
 The Lean Canvas consists of a total of **nine different fields** that describe how you create value for your customers with the company, how this value gets to your customers and how money can be earned with it. [1]
 
 ## Come'N'Eat:
-Now that the [Product Vision Board](https://github.com/sedioben/IoTproject/wiki/Product-Vision-Board), the [Persona](https://github.com/sedioben/IoTproject/wiki/Personas) and the [Value Proposition Canvas](https://github.com/sedioben/IoTproject/wiki/Value-Proposition-Canvas) have been defined, the next step is to develop the Lean Canvas for Come'N'Eat, to have a **fast, easy method**  to **plan and execute our business models**:
+Now that the [Product Vision Board](https://github.com/sedioben/IoTproject/wiki/Product-Vision-Board), the [Persona](https://github.com/sedioben/IoTproject/wiki/Personas) and the [Value Proposition Canvas](https://github.com/sedioben/IoTproject/wiki/Value-Proposition-Canvas) have been defined, the next step is to develop the Lean Canvas for Come'N'Eat, to have a **fast, easy method**  to **plan and execute our business model**:
 
 ![](https://github.com/sedioben/IoTproject/blob/master/LeanCanvas.png)
 
