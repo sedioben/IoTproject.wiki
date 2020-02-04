@@ -41,5 +41,5 @@ In the Ideation phase, we have designed the deliverer's entry into the house in 
 
 **3. Smart lock needs an additional bridge**
 
-For a Smart Lock to be opened by a mobile phone, it is connected via Bluetooth. For our scenario, especially for the authentication of the supplier, the Smart Lock must be opened securely via the Internet. In the period of the exploration phase, it became apparent that the Nuki Standard Lock is not sufficient, as it only offers an ad-hoc connection via Bluetooth. For this reason, the Nuki Bridge has to be purchased to ensure a smooth authentication of the deliverer. For more information on how to set it up, click [here](ttps://nuki.io/de/blog/smart-home-de/so-wirds-gemacht-nuki-mit-alexa-verbinden/). 
+For a Smart Lock to be opened by a mobile phone, it is connected via Bluetooth. For our scenario, especially for the authentication of the supplier, the Smart Lock must be opened securely via the Internet. In the period of the exploration phase, it became apparent that the Nuki Standard Lock is not sufficient, as it only offers an ad-hoc connection via Bluetooth. For this reason, the Nuki Bridge has to be purchased to ensure a smooth authentication of the deliverer. For more information on how to set it up, click [here](https://nuki.io/de/blog/smart-home-de/so-wirds-gemacht-nuki-mit-alexa-verbinden/). 
 
