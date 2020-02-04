@@ -8,9 +8,9 @@ Not every device in our setup is Internet-capable.
 * The Nuki lock and the Nuki bridge -> The router is the gateway to the Internet.
 
 **Devices are organizing their connection to the Internet:**
-* Smartphone and Smartwatch are connected through Bluetooth.
+* Smartphone and smartwatch are connected through Bluetooth.
 * Smartphones and the Internet are connected through cellular.
-* Our Servers and the Internet are connected through WAN / LAN.
+* Our servers and the Internet are connected through WAN / LAN.
 * The food delivery company and the Internet are connected through WAN / LAN.
 * The customer's router and the Internet are connected through WAN / LAN.
 * The deliverer's smartphone and the Internet are connected through cellular.
@@ -24,17 +24,17 @@ Not every device in our setup is Internet-capable.
 When it comes to messaging, we often have both in our set up - push and pull. 
 
 **Overview of all the push connections:**
-* The Smartwatch and the Smartphone are sending the activity data and health data from the customer to our servers (push)
-* Our Servers proactively send the individual meal proposals to the customer's devices (push)
-* When the order is processed, we send the request with all the details to the food delivery company (push)
-* The Nuki bridge initiates the command to the lock to open or close the door (push)
-* The Amazon Echo sends the entered voice command from the delivery guy to process the commands (push)
+* The smartwatch and the smartphone are sending the activity data and health data from the customer to our servers (push).
+* Our servers proactively send the individual meal proposals to the customer's devices (push).
+* When the order is processed, we send the request with all the details to the food delivery company (push).
+* The Nuki bridge initiates the command to the lock to open or close the door (push).
+* The Amazon Echo sends the entered voice command from the deliverer to process the commands (push).
 
 **Overview of all the pull connections:**
-* The server pulls the current activity data and health data from the customer (pull)
-* The server pulls the geolocation of the customer to calculate the arrival time (pull)
-* The server pulls the location of the delivery guy bringing the food (pull)
-* The deliverer's smartphone is pulling the authentication token from the NFC tag in front of the door (pull)
+* The server pulls the current activity data and health data from the customer (pull).
+* The server pulls the geolocation of the customer to calculate the arrival time (pull).
+* The server pulls the location of the delivery guy bringing the food (pull).
+* The deliverer's smartphone is pulling the authentication token from the NFC tag in front of the door (pull).
 * The Nuki bridge is pulling the current lock status from the Nuki lock.
 
 ## Data Transport
