@@ -1,4 +1,4 @@
-In the Internet of Things, **digital business model patterns inevitably mix with those from the non-digital world** to form a **hybrid construct**, as is particularly evident from the value creation stages of an abstract Internet of Things application. Elgar Fleisch has developed a **multi-layer IoT architecture model:** [1] <br>
+In the Internet of Things, **digital business model patterns inevitably mix with those from the non-digital world** to form a **hybrid construct**, as is particularly evident from the value creation stages of an abstract Internet of Things application. Elgar Fleisch et al. have developed a **multi-layer IoT architecture model:** [1] <br>
 
 ![](https://github.com/sedioben/IoTproject/blob/master/IOTArchitecture1.png)
 
