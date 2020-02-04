@@ -12,6 +12,14 @@ In the case of a "self-cooking scenario", the following media breaks occur:
 * Set the table to eat the meal
 * Cleaning and tidying up the kitchen 
 
+In the case of a "delivery service scenario", the following media breaks occur:
+
+* Check the delivery services and their menus
+* Order the food via an app 
+* Specify a time at which the food is to be delivered
+* Wait at home until the delivery service arrives
+* Set the table and unpack the food to eat the meal
+
 With the digital service **"Come'N'Eat"** the mentioned **media breaks can be solved** as follows: 
 
 * Individual meal suggestions through analysis of the personal profile (health data, fitness data, movement data, etc.)
