@@ -28,6 +28,12 @@ The basic requirement of Meal Delivery is to enable the deliverer entering the h
 **5. Meal Placement** <br>
 The basic requirement of Meal Placement is to guide the user in a department for placing a meal in a defined place.
 
+** Decision Process for Minimum Viable Product **
+
+With the basis of the Co Creation Process, core processes listed above have been identified to fulfill the value proposition outlined in the [Lean Canvas](https://github.com/sedioben/IoTproject/wiki/Lean-Canvas). The processes are defined as EPICs in the User Story Map and minimum requirements have been defined in a workshop session. Stories that are beyond the expectations of an MVP have been collected in a later release.
+
+
+
 ***
 
 Source: <br>
