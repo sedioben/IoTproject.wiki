@@ -6,7 +6,9 @@
 _Use of IoT devices in the incumbent delivery service enables end-to-end delivery experience with replicator effect_
 
 **Technical Validation of Architecture to identify existing media breaks (Fleisch):**
-  * Feasibility Study - Sedi & Marc
+  * Feasibility Study:
+
+In a Feasibility Study, the IoT Stack has been analyzed with respect to the fulfillment of the Digital Service through the layers of Analytics, Connectivity, Sensors / Actuators  and Physical Things. In that context, no layer was identified to provide inconsistency towards the fulfillment of the service. The sensors and actuators as well as its communication behavior outline integrated environment enabling the replicator effect through IoT devices. 
 
 **Survey of Test Lab participants:**
   * NPS Survey:
