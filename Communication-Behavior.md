@@ -57,7 +57,7 @@ When looking at the data transport, we see that we have the following kinds of t
 ## Network Organisation and Structure
 In our IoT set up, we have the following network organizations and structures: 
 
-![](https://github.com/sedioben/IoTproject/blob/master/Network_Organization.jpg)
+![](https://github.com/sedioben/IoTproject/blob/master/Communication%20Behavior.jpg)
 
 * The smartphone and the smartwatch are connected via Bluetooth in a star topology.
 * The smartphone and the Internet are connected through cellular which is also organized in a star topology.
@@ -73,5 +73,3 @@ In our IoT set up, we have the following network organizations and structures:
 
 The only two operation modes which are not 'infrastructure' are the operation modes between the Nuki door lock and the Nuki bridge and the Nuki door lock and the Smartphone. The operation mode is ad-hoc. This is because the devices are connected directly to each other and in this connection setup an access point is not required. 
 The only situation when the whole connection operates in an infrastructure mode is when the door lock is controlled over a Smartphone but through the bridge. Then the router takes the role of the access point and connects those two devices with each other. 
-
-![](https://github.com/sedioben/IoTproject/blob/master/Communication%20Behavior.jpg)
