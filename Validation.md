@@ -39,4 +39,4 @@ After showing the service of Come'N'Eat to ten participants in our Smart Living 
 
 Even though the living lab test run by deliverers has been 100 percent successful, within the tests, a few occurrences took place, where Alexa did not fully understand the request. In that case, she offered alternative requests, that lead to the successful placement of meals. 
 
-### **Hypothesis 1 is fulfilled**
+### **Hypothesis 2 is fulfilled**
