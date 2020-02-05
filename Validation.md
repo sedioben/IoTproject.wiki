@@ -17,6 +17,8 @@ In a Feasibility Study, the IoT Stack has been analyzed with respect to the fulf
 
 After showing the service of Come'N'Eat to ten participants in our Smart Living Lab, the total net promoter score was 9.0. The likeliness of fulfilling the food replicator value proposition with 9 Promoters and 1 Passive. 
 
+### **Hypothesis 1 is fulfilled**
+
 ## **Hypothesis 2** <br>
 _Voice Assistant coordinates deliverer for meal placement and leaving the flat_
 
@@ -36,3 +38,5 @@ After showing the service of Come'N'Eat to ten participants in our Smart Living 
 * Analyzing conversation without successful outcome by means of dead ends. 
 
 Even though the living lab test run by deliverers has been 100 percent successful, within the tests, a few occurrences took place, where Alexa did not fully understand the request. In that case, she offered alternative requests, that lead to the successful placement of meals. 
+
+### **Hypothesis 1 is fulfilled**
