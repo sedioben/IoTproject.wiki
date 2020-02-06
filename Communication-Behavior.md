@@ -59,17 +59,17 @@ In our IoT set up, we have the following network organizations and structures:
 
 ![](https://github.com/sedioben/IoTproject/blob/master/Communication%20Behavior.jpg)
 
-* The smartphone and the smartwatch are connected via Bluetooth in a star topology.
+* The smartphone and the smartwatch are connected via Bluetooth in a point to point connection.
 * The smartphone and the Internet are connected through cellular which is also organized in a star topology.
 * The Internet any our backend service are connected through Wide Area Network / LAN which is also organized in a star topology.
 * The Internet and the food delivery are connected through Wide Area Network / LAN which is also organized in a star topology.
 * The food delivery driver with the Internet is connected through cellular which is also organized in a star topology.
-* Nuki lock with the Nuki bridge is organized in a Bluetooth mesh topology (ad-hoc).
-* Nuki bridge with the router is connected through ethernet/wifi which is also organized in a star topology.
-* Amazon Echo with the router is connected through ethernet which is organized in a star topology.
+* Nuki lock with the Nuki bridge is organized in a Bluetooth star topology (ad-hoc). Because **more than just one** Nuki lock can be connected to the same bridge. 
+* Nuki bridge with the router is connected through ethernet/wifi which is also organized in a point to point connection.
+* Amazon Echo with the router is connected through ethernet which is organized in a point to point connection.
 * The router with the Internet is connected through Wide Area Network / LAN which is organized in a star topology.
 
 ## Operation Mode
 
-The only two operation modes which are not 'infrastructure' are the operation modes between the Nuki door lock and the Nuki bridge and the Nuki door lock and the Smartphone. The operation mode is ad-hoc. This is because the devices are connected directly to each other and in this connection setup an access point is not required. 
-The only situation when the whole connection operates in an infrastructure mode is when the door lock is controlled over a Smartphone but through the bridge. Then the router takes the role of the access point and connects those two devices with each other. 
+The only two operation modes which are not 'infrastructure', are the operation modes between the Nuki door lock and the Nuki bridge, the Nuki door lock and the Smartphone and the Smartwatch with the Smartphone. The operation mode is ad-hoc. This is because the devices are connected directly to each other and in this connection setup an access point is not required. 
+The only situation when the Nuki lock and bridge connection operates in an infrastructure mode is when the door lock is controlled over a Smartphone but through the bridge. Then the router takes the role of the access point and connects those two devices with each other. 
