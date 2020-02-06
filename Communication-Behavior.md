@@ -57,7 +57,7 @@ When looking at the data transport, we see that we have the following kinds of t
 ## Network Organisation and Structure
 In our IoT set up, we have the following network organizations and structures: 
 
-![](https://github.com/sedioben/IoTproject/blob/master/Communication%20Behavior.jpg)
+![](https://github.com/sedioben/IoTproject/blob/master/Communication_behavior.pdf)
 
 * The smartphone and the smartwatch are connected via Bluetooth in a point to point connection.
 * The smartphone and the Internet are connected through cellular which is also organized in a star topology.
